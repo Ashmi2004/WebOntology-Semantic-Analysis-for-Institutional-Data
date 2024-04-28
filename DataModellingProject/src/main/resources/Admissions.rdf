@@ -1,0 +1,1242 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/"
+     xml:base="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:admissions="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applyForProgramme -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applyForProgramme">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresOnlineApplication"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#belongsToDept -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#belongsToDept">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offersProgrammes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#forDept -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#forDept">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#hasSpecialization -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#hasSpecialization">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#specializationFor"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offeredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offeredBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offers"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offers -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offers">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offersProgrammes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#offersProgrammes">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#providedFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#providedFor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#providedForProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#providedForProgram">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresCourseFees"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiredForProgrammes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiredForProgrammes">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresImportantDates"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresContactInfo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresContactInfo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresCourseFees -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresCourseFees">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresEligibility -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresEligibility">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresImportantDates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresImportantDates">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresOnlineApplication -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresOnlineApplication">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresSelectionProcedure -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#requiresSelectionProcedure">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#specializationFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#specializationFor"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ReportingDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ReportingDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ResultAnnouncementDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ResultAnnouncementDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#address -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#address">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationDeadline -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationDeadline">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationFees -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationFees">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationOpening -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationOpening">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationURL -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationURL">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#batch -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#batch">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFees -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFees">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#creditRequirements -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#creditRequirements">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#deptName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#deptName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#emailAddress -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#emailAddress">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#examDetails -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#examDetails">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#highestQualification -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#highestQualification">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#industryCollaborations -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#industryCollaborations">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phone -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phone">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeDuration">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInfo"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInTake -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInTake">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInfo"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInfo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInfo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:comment>Provides programme infromation</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeName">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInfo"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#scholarType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#scholarType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#specializationName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#specializationName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#BTech -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#BTech">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#IntegratedMTech"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#IntegratedMTech -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#IntegratedMTech">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Master_of_Science -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Master_of_Science">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Ph.D. -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Ph.D.">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Post_Graduate_Diploma -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Post_Graduate_Diploma">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Specialization"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIMLSpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIMLSpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:specializationName>AI ML</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DTSpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DTSpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#digitalSocietyDept"/>
+        <admissions:specializationName>Digital Society</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NCSpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NCSpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:specializationName>Networking and Communication</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSYSpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSYSpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:specializationName>Software Systems</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCSSpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCSSpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:specializationName>Theoretical Computer Science</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSISpecialization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSISpecialization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:specializationFor rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:specializationName>VLSI</admissions:specializationName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#admissionIIITB -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#admissionIIITB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Admissions"/>
+        <admissions:forDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:offeredBy rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteIIITB"/>
+        <admissions:requiresContactInfo rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#contactInfo"/>
+        <admissions:batch rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2024</admissions:batch>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#BTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">160</admissions:creditRequirements>
+        <admissions:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</admissions:examDetails>
+        <admissions:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">4</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80</admissions:programmeInTake>
+        <admissions:programmeName>BTech CSE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#BTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">160</admissions:creditRequirements>
+        <admissions:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</admissions:examDetails>
+        <admissions:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">4</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">30</admissions:programmeInTake>
+        <admissions:programmeName>BTech ECE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#contactInfo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#contactInfo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ContactInformation"/>
+        <admissions:emailAddress>iiitb.ac.in</admissions:emailAddress>
+        <admissions:phone>8099127788</admissions:phone>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesBTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesBTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">290000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesIMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesIMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">290000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesMSResearch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesMSResearch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">170000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">290000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesPGDiploma -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesPGDiploma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">316000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesPHD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesPHD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CourseFees"/>
+        <admissions:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
+        <admissions:courseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">170000</admissions:courseFees>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
+        <admissions:deptName>Computer Science and Engineering</admissions:deptName>
+        <admissions:industryCollaborations>IBM</admissions:industryCollaborations>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#digitalSocietyDept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#digitalSocietyDept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society"/>
+        <admissions:deptName>Digital Society</admissions:deptName>
+        <admissions:industryCollaborations>Deloite</admissions:industryCollaborations>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
+        <admissions:deptName>Electronics and Communication Engineering</admissions:deptName>
+        <admissions:industryCollaborations>Qualcom</admissions:industryCollaborations>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#IntegratedMTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">180</admissions:creditRequirements>
+        <admissions:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</admissions:examDetails>
+        <admissions:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20</admissions:programmeInTake>
+        <admissions:programmeName>Integrated MTech ECE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateBTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateBTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-31T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-18T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateIMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateIMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-31T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-18T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateMSResearch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateMSResearch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-08-01T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-12T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDateMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-31T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-17T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDatePGDiploma -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDatePGDiploma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-08-01T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-20T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDatePHD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#impDatePHD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ImportantDates"/>
+        <admissions:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
+        <admissions:ReportingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-08-01T00:00:00</admissions:ReportingDate>
+        <admissions:ResultAnnouncementDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-07-12T00:00:00</admissions:ResultAnnouncementDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#IntegratedMTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">160</admissions:creditRequirements>
+        <admissions:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</admissions:examDetails>
+        <admissions:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">80</admissions:programmeInTake>
+        <admissions:programmeName>Integrated MTech CSE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteIIITB -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteIIITB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
+        <admissions:offers rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#admissionIIITB"/>
+        <admissions:requiresContactInfo rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#contactInfo"/>
+        <admissions:address>Electronic City, Bangalore</admissions:address>
+        <admissions:instituteName>IIIT Bangalore</admissions:instituteName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Master_of_Science"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">64</admissions:creditRequirements>
+        <admissions:examDetails>Applicants will have to write written exam, followed by an interview if selected.
+Applicants with good GATE score will be exempted from the written exam, and will appear directly for an interview.
+Shortlisting of applicants will be done based on their academic background and other details submitted by the applicants.</admissions:examDetails>
+        <admissions:highestQualification>BTech</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">70</admissions:programmeInTake>
+        <admissions:programmeName>Master of Science by Research</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">64</admissions:creditRequirements>
+        <admissions:examDetails>Admissions to the M.Tech. (CSE) programme is on the basis of performance in the GATE examination. GATE scores (valid as of June 1, 2024) in CS - Computer Science and Information Technology will be considered for admission to the M.Tech. (CSE) programme.
+
+There is no fixed cut-off of GATE scores for admissions. In 2023, M.Tech. (CSE) admission offers were made up to GATE score of 480. The GATE score cut-off for 2024 will vary depending upon the applications received.</admissions:examDetails>
+        <admissions:highestQualification>65% in four-year bachelor&apos;s degree in engineering (i.e. B.E., B.Tech., or equivalent) in any one of the following (or equivalent) branches.
+
+Computer Science &amp; Engineering
+Computer Engineering
+Information Technology
+Information Systems
+Electronics &amp; Communication Engineering</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">150</admissions:programmeInTake>
+        <admissions:programmeName>MTech CSE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">64</admissions:creditRequirements>
+        <admissions:examDetails>Admissions to the M.Tech. (CSE) programme is on the basis of performance in the GATE examination. GATE scores (valid as of June 1, 2024) in CS - Computer Science and Information Technology will be considered for admission to the M.Tech. (CSE) programme.
+
+There is no fixed cut-off of GATE scores for admissions. In 2023, M.Tech. (CSE) admission offers were made up to GATE score of 480. The GATE score cut-off for 2024 will vary depending upon the applications received.</admissions:examDetails>
+        <admissions:highestQualification>65% in four-year bachelor&apos;s degree in engineering (i.e. B.E., B.Tech., or equivalent) in any one of the following (or equivalent) branches.
+
+Computer Science &amp; Engineering
+Computer Engineering
+Information Technology
+Information Systems
+Electronics &amp; Communication Engineering</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">30</admissions:programmeInTake>
+        <admissions:programmeName>MTech ECE Programme</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppBTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppBTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-03T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-26T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppIMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppIMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-03T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-26T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppMSResearch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppMSResearch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-20T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-18T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppMTech -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppMTech">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-06T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-03-15T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppPGDiploma -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppPGDiploma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#OnlineApplication"/>
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-20T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-18T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppPHD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppPHD">
+        <admissions:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
+        <admissions:applicationDeadline rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-20T00:00:00</admissions:applicationDeadline>
+        <admissions:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1000</admissions:applicationFees>
+        <admissions:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-18T00:00:00</admissions:applicationOpening>
+        <admissions:applicationURL>academia.com</admissions:applicationURL>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Ph.D."/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20</admissions:creditRequirements>
+        <admissions:examDetails>Applicants to take either a national entrance examination, as specified by concerned research domains, or a domain-specific entrance examination at IIIT-Bangalore before the interview.</admissions:examDetails>
+        <admissions:highestQualification>Master’s degree (or equivalent), as well as have a good academic and, where applicable, technical track record.</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">50</admissions:programmeInTake>
+        <admissions:programmeName>PH.D.</admissions:programmeName>
+        <admissions:scholarType>Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Post_Graduate_Diploma"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <admissions:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+        <admissions:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int">64</admissions:creditRequirements>
+        <admissions:examDetails>Candidates with a valid score in CAT 2023, CEED 2024, CUCET 2024 or CUET (PG) 2024 may be exempted from appearing for the written test as part of the selection process.</admissions:examDetails>
+        <admissions:highestQualification>An under-graduate degree (of at least 3-year duration) in any discipline (including arts, science, commerce, design, management, law, engineering etc.) with a first division/class from a recognised University. Those expecting to graduate by 1st August 2024 may also apply.</admissions:highestQualification>
+        <admissions:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</admissions:programmeDuration>
+        <admissions:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int">150</admissions:programmeInTake>
+        <admissions:programmeName>Post Graduate Diploma</admissions:programmeName>
+        <admissions:scholarType>Non Residential</admissions:scholarType>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE"/>
+        </owl:members>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#belongsToDept"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInTake"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</swrl:argument2>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+

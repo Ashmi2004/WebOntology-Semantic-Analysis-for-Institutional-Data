@@ -1,0 +1,100 @@
+package com.example.datamodellingproject.Repositories;
+
+import com.example.datamodellingproject.Utilities.SPARQL;
+import com.google.gson.JsonArray;
+import com.google.gson.JsonObject;
+import lombok.AllArgsConstructor;
+import lombok.RequiredArgsConstructor;
+import org.apache.jena.query.Query;
+import org.apache.jena.query.QueryFactory;
+import org.apache.jena.rdf.model.Model;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+import java.util.List;
+import java.util.Map;
+
+@Component
+@RequiredArgsConstructor
+public class AdmissionsIIITBRepo {
+    private final String prefix = "PREFIX owl: <http://www.w3.org/2002/07/owl#> " +
+            "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> " +
+            "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> ";
+
+    private final String namespace="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#";
+
+    @Autowired
+    private final SPARQL sparql;
+
+    public List<Map<String, Object>>  fetchDepartments(Model model){
+        String queryStr= prefix+ "SELECT ?DeptName WHERE { "+ "?dept a <" +namespace+"Departments>;<"+
+                namespace+"deptName> ?DeptName "+"}";
+        Query query= QueryFactory.create(queryStr);
+        List<Map<String, Object>>  jsonArray =sparql.executeQuery(model,query);
+        return jsonArray;
+    }
+
+    public List<Map<String, Object>>  fetchProgrammes(Model model){
+        String queryStr= prefix+ "SELECT ?programmeName ?programmeDuration ?courseCredits ?programmeInTake ?scholarType ?courseFees "+
+        "WHERE { "+
+	"?program a <"+namespace+"Programmes>;<"+
+           namespace+ "programmeName> ?programmeName;<"+
+            namespace+"programmeDuration> ?programmeDuration;<"+
+            namespace+"creditRequirements> ?courseCredits;<"+
+            namespace+"programmeInTake> ?programmeInTake;<"+
+            namespace+"scholarType> ?scholarType;<"+
+            namespace+"requiresCourseFees> ?fees . "+
+                "?fees <"+namespace+"courseFees> ?courseFees"+
+        "} ORDER BY ?programmeName";
+        Query query= QueryFactory.create(queryStr);
+        List<Map<String, Object>>  jsonArray =sparql.executeQuery(model,query);
+        return jsonArray;
+    }
+
+    public List<Map<String, Object>>  fetchInstituteDetails(Model model){
+        String queryStr= prefix+ "SELECT ?Name ?emailAddress ?address ?phone " +
+                "WHERE{ " +
+                "?institute a <"+namespace+"Institute>;<" +
+                namespace+"instituteName> ?Name;<" +
+                namespace+"address> ?address;<" +
+                namespace+"requiresContactInfo> ?contact ." +
+                "?contact <"+namespace+"emailAddress> ?emailAddress;<" +
+                namespace+"phone> ?phone " +
+                "}";
+        Query query= QueryFactory.create(queryStr);
+        List<Map<String, Object>>  jsonArray =sparql.executeQuery(model,query);
+        return jsonArray;
+    }
+
+    public List<Map<String, Object>>  fetchProgrammeEligibility(Model model){
+        String queryStr= prefix+ "SELECT ?programmeName ?eligibility " +
+                "WHERE{ " +
+                "?program a <"+namespace+"Programmes>;<" +
+                namespace+"programmeName> ?programmeName;<" +
+                namespace+"highestQualification> ?eligibility" +
+                "} " +
+                "ORDER BY ?programmeName";
+        Query query= QueryFactory.create(queryStr);
+        List<Map<String, Object>>  jsonArray =sparql.executeQuery(model,query);
+        return jsonArray;
+    }
+
+    public List<Map<String, Object>>  fetchProgrammeSelectionProcedure(Model model){
+        String queryStr= prefix+ "SELECT ?programmeName ?examDetails ?applicationURL ?StartDate ?Deadline ?applicationFees " +
+                "WHERE{ " +
+                "?program a <"+namespace+"Programmes>;<" +
+                namespace+"programmeName> ?programmeName;<" +
+                namespace+"examDetails> ?examDetails;<" +
+                namespace+"requiresOnlineApplication> ?onlineApp ." +
+                "?onlineApp <"+namespace+"applicationURL> ?applicationURL;<" +
+                namespace+"applicationOpening> ?StartDate;<" +
+                namespace+"applicationDeadline> ?Deadline;<" +
+                namespace+"applicationFees> ?applicationFees " +
+                "} " +
+                "ORDER BY ?programmeName";
+        Query query= QueryFactory.create(queryStr);
+        List<Map<String, Object>>  jsonArray =sparql.executeQuery(model,query);
+        return jsonArray;
+    }
+
+}
