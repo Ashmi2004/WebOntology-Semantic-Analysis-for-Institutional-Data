@@ -19,6 +19,7 @@ public class AdmissionsRepo {
             "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> ";
 
     private final String namespace="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#";
+    private final String namespace1="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#";
 
     @Autowired
     private final SPARQL sparql;
@@ -65,13 +66,16 @@ public class AdmissionsRepo {
     }
 
     public Map<String, List<Map<String, Object>>>  fetchProgrammeEligibility(Model model){
-        String queryStr= prefix+ "SELECT ?programmeName ?eligibility " +
+        String queryStr= prefix+ "SELECT ?program ?programmeName ?eligibility " +
                 "WHERE{ " +
-                "?program a <"+namespace+"Programmes>;<" +
+                "{ ?program a <"+namespace+"Programmes>;<" +
                 namespace+"programmeName> ?programmeName;<" +
-                namespace+"highestQualification> ?eligibility" +
+                namespace+"highestQualification> ?eligibility} " +
+                "UNION {?program a <"+namespace1+"Modes>;<"
+                + namespace1+"examName> ?programmeName;<" +
+                namespace1+"eligibilty> ?eligibility} " +
                 "} " +
-                "ORDER BY ?programmeName";
+                "ORDER BY ?program";
         Query query= QueryFactory.create(queryStr);
         Map<String, List<Map<String, Object>>> jsonArray =sparql.executeQuery(model,query);
         return jsonArray;
