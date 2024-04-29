@@ -37,7 +37,8 @@
   }
 }
 .tab-list {
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid #c6d9f7;
+  border-radius: 5%;
   padding-left: 0;
 }
 
@@ -46,10 +47,30 @@
   list-style: none;
   margin-bottom: -1px;
   padding: 0.5rem 0.75rem;
+  width:calc(95% / 3);
 }
 
 .tab-list-active {
   background-color: white;
-  border: solid #ccc;
-  border-width: 1px 1px 0 1px;
+  border: solid #c6d9f7;
+  border-width: 3px 3px 0 3px;
+  border-top-left-radius: 40%;
+  border-top-right-radius: 40%;
+  padding-top: 2%;
+  border-block-start-color: #c6d9f7;
 }
+
+.h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size:xx-large;
+  font-weight: 800;
+  font-style: italic;
+  color:  #2875f0 ;
+}
+
+/* .button {
+  background-color: blanchedalmond;
+  border: black;
+  border-width: 1px 1px 0 1px;
+  border-radius: 5%;
+} */

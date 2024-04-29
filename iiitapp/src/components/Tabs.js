@@ -37,6 +37,7 @@ class Tabs extends Component {
     return (
       <div className="tabs">
         <ol className="tab-list">
+          <div className='button'>
           {children.map((child) => {
             const { label } = child.props;
 
@@ -49,6 +50,7 @@ class Tabs extends Component {
               />
             );
           })}
+          </div>
         </ol>
         <div className="tab-content">
           {children.map((child) => {

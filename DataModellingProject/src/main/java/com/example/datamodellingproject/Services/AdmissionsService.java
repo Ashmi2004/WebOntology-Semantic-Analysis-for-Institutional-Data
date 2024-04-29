@@ -47,7 +47,7 @@ public class AdmissionsService {
             Model model= rdfModelLoader.getMergedModel();
             return admissionsRepo.fetchProgrammeEligibility(model);
         }catch (Exception e){
-            System.out.println("Error:");
+            System.out.println("Error:"+e);
             return jsonObjectList;
         }
     }
