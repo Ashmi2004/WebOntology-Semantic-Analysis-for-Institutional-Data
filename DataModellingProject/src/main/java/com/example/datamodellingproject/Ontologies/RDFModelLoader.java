@@ -89,8 +89,8 @@ public class RDFModelLoader {
         Property  courseCredit= model.createProperty(iiith+"courseCredit");
         Property courseFees = model.createProperty(iiitb+"courseFees");
         Property  couseFees= model.createProperty(iiith+"couseFees");
-        Property duration = model.createProperty(iiitb+"duration");
-        Property  programmeDuration= model.createProperty(iiith+"programmeDuration");
+        Property duration = model.createProperty(iiith+"duration");
+        Property  programmeDuration= model.createProperty(iiitb+"programmeDuration");
         Property highestQualification = model.createProperty(iiitb+"highestQualification");
         Property  eligibility= model.createProperty(iiith+"eligibility");
         Property examDetails = model.createProperty(iiitb+"examDetails");
@@ -101,20 +101,29 @@ public class RDFModelLoader {
         Property  formClose= model.createProperty(iiith+"formClosingDate");
         Property appOpen = model.createProperty(iiitb+"applicationOpening");
         Property  formOpen= model.createProperty(iiith+"formOpenDate");
+        Property instituteName = model.createProperty(iiitb+"instituteName");
+        Property  InstituteName= model.createProperty(iiith+"InstituteName");
+        Property deptName = model.createProperty(iiitb+"deptName");
+        Property  disciplineName= model.createProperty(iiith+"disciplineName");
+        Property programmeName = model.createProperty(iiitb+"programmeName");
+        Property  programmeNameH= model.createProperty(iiith+"programmeName");
 
-        model.add(address,OWL.equivalentProperty,instituteAddress);
-        model.add(emailAddress,OWL.equivalentProperty,InstituteEmail);
-        model.add(phone,OWL.equivalentProperty,InstitutePhone);
-        model.add(appFees,OWL.equivalentProperty,admFees);
-        model.add(appURL,OWL.equivalentProperty,admURL);
-        model.add(creditReq,OWL.equivalentProperty,courseCredit);
-        model.add(courseFees,OWL.equivalentProperty,couseFees);
-        model.add(duration,OWL.equivalentProperty,programmeDuration);
-        model.add(highestQualification,OWL.equivalentProperty,eligibility);
-        model.add(examDetails,OWL.equivalentProperty,examDetailsH);
-        model.add(hasIntake,OWL.equivalentProperty,programmeInTake);
-        model.add(appDeadline,OWL.equivalentProperty,formClose);
-        model.add(appOpen,OWL.equivalentProperty,formOpen);
+        model.add(address,OWL.sameAs,instituteAddress);
+        model.add(emailAddress,OWL.sameAs,InstituteEmail);
+        model.add(phone,OWL.sameAs,InstitutePhone);
+        model.add(appFees,OWL.sameAs,admFees);
+        model.add(appURL,OWL.sameAs,admURL);
+        model.add(creditReq,OWL.sameAs,courseCredit);
+        model.add(courseFees,OWL.sameAs,couseFees);
+        model.add(duration,OWL.sameAs,programmeDuration);
+        model.add(highestQualification,OWL.sameAs,eligibility);
+        model.add(examDetails,OWL.sameAs,examDetailsH);
+        model.add(hasIntake,OWL.sameAs,programmeInTake);
+        model.add(appDeadline,OWL.sameAs,formClose);
+        model.add(appOpen,OWL.sameAs,formOpen);
+        model.add(instituteName,OWL.sameAs,InstituteName);
+        model.add(deptName,OWL.sameAs,disciplineName);
+        model.add(programmeName,OWL.sameAs,programmeNameH);
 
         return model;
     }
