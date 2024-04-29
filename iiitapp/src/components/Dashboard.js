@@ -8,7 +8,7 @@ function Dashboard() {
     <div>
       <h1>Dashboard</h1>
       <Tabs>
-        <div label="IIIT B">
+        <div label="IIIT Bangalore">
           IIIT <em>Bangalore</em>!
         </div>
         <div label="IIIT H">

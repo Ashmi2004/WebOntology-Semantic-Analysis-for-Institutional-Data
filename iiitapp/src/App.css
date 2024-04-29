@@ -38,7 +38,7 @@
 }
 .tab-list {
   border-bottom: 1px solid #c6d9f7;
-  border-radius: 5%;
+  border-radius: 2%;
   padding-left: 0;
 }
 
@@ -54,15 +54,27 @@
   background-color: white;
   border: solid #c6d9f7;
   border-width: 3px 3px 0 3px;
-  border-top-left-radius: 40%;
-  border-top-right-radius: 40%;
-  padding-top: 2%;
+  border-top-left-radius: 5%;
+  border-top-right-radius: 5%;
+  padding-top: 1%;
   border-block-start-color: #c6d9f7;
+}
+.title {
+  padding-left: 40%;
+
 }
 
 .h1 {
   font-family: "Times New Roman", Times, serif;
   font-size:xx-large;
+  font-weight: 800;
+  font-style: italic;
+  color:  #2875f0 ;
+}
+
+.h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size:x-large;
   font-weight: 800;
   font-style: italic;
   color:  #2875f0 ;

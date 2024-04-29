@@ -9,9 +9,9 @@ const Programmes = () => {
         <div
            
         >
-        <div> <h1 className='h1'>Programmes offered!</h1> </div> 
+        <div className="title"> <h1 className='h1'>Programmes offered!</h1> </div> 
             <Tabs>
-            <div label="IIIT B">
+            <div label="IIIT Bangalore">
             IIIT <em>Bangalore</em>!
             </div>
             <div label="IIIT H">
