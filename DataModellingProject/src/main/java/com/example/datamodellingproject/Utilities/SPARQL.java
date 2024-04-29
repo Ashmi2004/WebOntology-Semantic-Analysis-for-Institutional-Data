@@ -19,7 +19,11 @@ import java.util.Map;
 @Component
 @RequiredArgsConstructor
 public class SPARQL {
-    public List<Map<String, Object>>  executeQuery(Model model, Query query) {
+
+    private final static String namespace="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#";
+    private final static String namespaceIIITH="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#";
+
+    public Map<String, List<Map<String, Object>>>  executeQuery(Model model, Query query) {
         Reasoner reasoner = ReasonerRegistry.getOWLReasoner();
         reasoner = reasoner.bindSchema(model);
         InfModel infModel = ModelFactory.createInfModel(reasoner, model);
@@ -33,7 +37,8 @@ public class SPARQL {
                 soln.varNames().forEachRemaining(varName -> {
                     RDFNode value = soln.get(varName);
                     // Add property-value pair to the JSON object
-                    jsonObject.put(varName, value.toString());
+                    String plainValue = getPlainValue(value);
+                    jsonObject.put(varName, plainValue);
                 });
                 jsonArray.add(jsonObject);
             }
@@ -41,6 +46,49 @@ public class SPARQL {
         } finally {
             qexec.close();
         }
-        return jsonArray;
+
+        Map<String, List<Map<String, Object>>> programLists = new HashMap<>();
+
+        for (Map<String, Object> map : jsonArray) {
+            String programUri = (String) map.get("program"); // Assuming "program" is the key for the program URI
+            String programKey = getProgramKey(programUri); // Get the prefix of the program URI
+            programLists.putIfAbsent(programKey, new ArrayList<>());
+        }
+
+// Populate lists based on program URI prefixes
+        for (Map<String, Object> map : jsonArray) {
+            String programUri = (String) map.get("program"); // Assuming "program" is the key for the program URI
+            String programKey = getProgramKey(programUri); // Get the prefix of the program URI
+            List<Map<String, Object>> programList = programLists.get(programKey);
+            programList.add(map);
+        }
+        return programLists;
     }
+
+    private static String getPlainValue(RDFNode value) {
+        // If the value is a literal
+        if (value.isLiteral()) {
+            String literalValue = value.toString();
+            // Remove surrounding quotes
+            literalValue = literalValue.replaceAll("^\"|\"\\^\\^.*$", "");
+            // Remove datatype annotation (^xsd:...)
+            literalValue = literalValue.split("\\^\\^")[0];
+            return literalValue;
+        } else {
+            // For other types of RDFNode, return string representation
+            return value.toString();
+        }
+    }
+
+    private static String getProgramKey(String programUri) {
+        if (programUri.startsWith(namespace)) {
+            return "iiitb";
+        } else if (programUri.startsWith(namespaceIIITH)) {
+            return "iiith";
+        } else {
+            // Handle other cases if necessary
+            return null;
+        }
+    }
+
 }

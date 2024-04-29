@@ -97,6 +97,12 @@
     
 
 
+    <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstituteName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstituteName"/>
+    
+
+
     <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstitutePhone -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstitutePhone"/>
@@ -127,6 +133,12 @@
     
 
 
+    <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#disciplineName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#disciplineName"/>
+    
+
+
     <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#duration -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#duration"/>
@@ -150,6 +162,12 @@
     <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#examDetails -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#examDetails"/>
+    
+
+
+    <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#examName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#examName"/>
     
 
 
@@ -229,6 +247,12 @@
     
 
 
+    <!-- http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#programmeName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#programmeName"/>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -300,6 +324,7 @@
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">116</admissions:courseCredit>
         <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">400000</admissions:couseFees>
         <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</admissions:duration>
+        <admissions:programmeName>BTech</admissions:programmeName>
     </owl:NamedIndividual>
     
 
@@ -310,6 +335,7 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>BioInformatics</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -326,6 +352,7 @@
 
     Scored 90% or more as aggregate in Maths, Physics and Chemistry. In this category, applicants are eligible for only the CND programme.
     Scored 85% or more as aggregate in Maths and any one subject among the following: History, Political Science, Geography, Economics, English Elective, Sociology. For e.g. if you have studied Maths and Sociology and scored 85% as aggregate in them. In this category, applicants are eligible for only the CHD programme.</admissions:eligibilty>
+        <admissions:examName>Boards</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</admissions:forCHD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</admissions:forCND>
         <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-06T23:59:59</admissions:formClosingDate>
@@ -341,6 +368,7 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Civil Engineering</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -350,6 +378,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Cognitive_Science">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Cognitive Science</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -359,6 +388,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Computational_Linguistics">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Computataional Linguistics</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -368,6 +398,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Computational_Natural_Sciences">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Computational Natural Sciences</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -377,6 +408,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Computer_Aided_Structural_Engineering">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MTech"/>
+        <admissions:disciplineName>Computer Aided Structural Engineering</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -390,6 +422,7 @@
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MTech"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Computer Science and Engineering</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -399,6 +432,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Computer_Science_and_Information_Security">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MTech"/>
+        <admissions:disciplineName>Computer Science and Information Security</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -415,6 +449,7 @@
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">140</admissions:courseCredit>
         <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">380000</admissions:couseFees>
         <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</admissions:duration>
+        <admissions:programmeName>Dual Degree</admissions:programmeName>
     </owl:NamedIndividual>
     
 
@@ -427,6 +462,7 @@
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Electronics and Communication Engineering</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -436,6 +472,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Human_Sciences">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Human Sciences</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -446,6 +483,7 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#AdmissionIIITHyd"/>
         <admissions:InstituteAddress>Professor CR Rao Rd, Gachibowli, Hyderabad, Telangana 500032</admissions:InstituteAddress>
         <admissions:InstituteEmail>query@iiit.ac.in</admissions:InstituteEmail>
+        <admissions:InstituteName>International Institue of Information Technology, Hyderabad</admissions:InstituteName>
         <admissions:InstitutePhone>+91 (40) 6653 1250</admissions:InstitutePhone>
     </owl:NamedIndividual>
     
@@ -460,6 +498,7 @@
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</admissions:courseCredit>
         <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60000</admissions:couseFees>
         <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</admissions:duration>
+        <admissions:programmeName>MS by Research</admissions:programmeName>
     </owl:NamedIndividual>
     
 
@@ -473,6 +512,7 @@
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">66</admissions:courseCredit>
         <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">400000</admissions:couseFees>
         <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</admissions:duration>
+        <admissions:programmeName>MTech</admissions:programmeName>
     </owl:NamedIndividual>
     
 
@@ -491,6 +531,7 @@
     Selected for training to represent India at certified International Olympiads in Informatics, Linguistics, Mathematics or Science (Astronomy, Biology, Chemistry and Physics) during the last 4 years. The qualifying Olympiads for each programme have been listed in the table below. Other Olympiads (including the Junior Science Olympiad) will not be considered.
     Selected for the Indian team at the certified International Olympiads during the last 4 years. The qualifying Olympiads for each programme have been listed in the table below. In this category, applicants are eligible for the 4-year undergraduate program (in addition to the 5-year dual-degree program) once they are selected through the interviews.
     Received a gold or silver medal at the Indian National Olympiad in Informatics (INOI) during the last 4 years. In this category, applicants are eligible for only the CSD programme.</admissions:eligibilty>
+        <admissions:examName>Olympiad</admissions:examName>
         <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-04-30T23:59:59</admissions:formClosingDate>
         <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-02-13T00:00:00</admissions:formOpenDate>
         <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-11T09:00:00</admissions:interviewDate>
@@ -508,6 +549,7 @@
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</admissions:courseCredit>
         <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60000</admissions:couseFees>
         <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</admissions:duration>
+        <admissions:programmeName>Ph.D</admissions:programmeName>
     </owl:NamedIndividual>
     
 
@@ -528,6 +570,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Product_Design_and_Management">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MTech"/>
+        <admissions:disciplineName>Product Design and Management</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -537,6 +580,7 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Spatial_Informatics">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
         <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:disciplineName>Spatial Informatics</admissions:disciplineName>
     </owl:NamedIndividual>
     
 
@@ -561,6 +605,7 @@ Computational Natural Sciences (CNS) 	M.Sc in fundamental sciences, M.E/M.Tech/B
 Spatial Informatics (SI) 	M.E/M.Tech/M.Sc all branches, MCA, MA (Geography)
 Cognitive Science 	BE/BTech/MBBS/MD/MA/MSc/MTech or equivalent degree in CogSci/Psychology/Linguistics/Philosophy/Sciences/related disciplines
 Human Sciences (HS) 	MPhil/M.A. in any discipline of the Humanities or Social Sciences; MPhil or M.Sc./M.S./M.Tech with research thesis; B.E./B.Tech with at least five years work experience</admissions:eligibilty>
+        <admissions:examName>Standing Committee</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</admissions:forCND>
@@ -585,6 +630,7 @@ Human Sciences (HS) 	MPhil/M.A. in any discipline of the Humanities or Social Sc
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Winter_Research">
         <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Modes"/>
         <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+        <admissions:examName>Winter Research</admissions:examName>
     </owl:NamedIndividual>
     
 
@@ -601,6 +647,7 @@ Human Sciences (HS) 	MPhil/M.A. in any discipline of the Humanities or Social Sc
         <admissions:eligibilty>Completed XI and XII or equivalent with Maths, Physics and Chemistry, outside India, by June 2024, or
 Hold a foreign passport, and completed XI and XII or equivalent, with Maths, Physics and Chemistry, anywhere, by June 2024
 SAT Test scores are mandatory for application; the essay part of SAT is not required. The applicant should have a minimum aggregate score of 1070 (out of a maximum of 1600) in SAT. The test scores should be reported directly to IIITH by the college board and the scores should reach IIITH on or before 31st May 2024. Applicant should have written the SAT test not earlier than May 2022.</admissions:eligibilty>
+        <admissions:examName>Direct Admission for Students Abroad (DASA)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</admissions:forCND>
@@ -622,6 +669,7 @@ SAT Test scores are mandatory for application; the essay part of SAT is not requ
         <admissions:eligibilty>Applicants must have appeared for JEE (Main) in 2024. The total percentile in this exam is mandatory for application to this mode of admission.
 For candidates who attempt JEE Main exam more than once in 2024 (as there are 2 sessions), the best percentile of the attempts as reported by NTA will be considered. Ties among applicants in the total percentile are resolved by considering first the Maths, then the Physics and then the Chemistry percentiles from the corresponding examination before ranking all applicants.
 Any ties at the subjects level among applicants will be handled by assigning the same rank to the applicants who will then be treated on par. Class XII marks have no bearing on the ranking and seat allotment.</admissions:eligibilty>
+        <admissions:examName>Joint Entrance Examination (JEE)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCND>
@@ -655,6 +703,7 @@ Applicants with a keen interest in a research programme and/or an aggregate of 8
 
 There will be negative marking of 25% for wrong answers in both the papers.
 Applicants for CSD programme must appear for the Computer Science and Engineering exam while applicants for ECD programme must appear for Electronics and Communication Engineering exam.</admissions:examDetails>
+        <admissions:examName>Lateral Entry Entrance Exam (LEEE)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCND>
@@ -677,6 +726,7 @@ Applicants for CSD programme must appear for the Computer Science and Engineerin
         <admissions:eligibilty>The basic eligibility for applying to this programme is that the candidate should be a resident of Hyderabad and submit a No Objection Certificate (NOC TEMPLATE) from their employer to attend classes in office hours. The candidate has to attend classes during their regular slots on week days (Mon – Sat). The classes for each course selected will be conducted twice or thrice a week. Attendance for the classes is mandatory. The candidates should take minimum of one subject and maximum of two subjects in a semester.
 
 Admission to PGSSP is based on the academic and professional record of applicants who have any of the following degrees:- a Bachelors or Master’s degree in Engineering/Technology (B.E./ B.Tech. or ME/M.Tech.), Master of Computer Applications (MCA), or a Master of Science / Mathematics (M.Sc.).</admissions:eligibilty>
+        <admissions:examName>Post Graduate Student Status Programme (PGSSP)</admissions:examName>
         <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-12-10T23:59:59</admissions:formClosingDate>
         <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-11-02T00:00:00</admissions:formOpenDate>
     </owl:NamedIndividual>
@@ -712,6 +762,7 @@ Human Sciences (HS) 	M.A. in any discipline of the Humanities or Social Sciences
 
 *GA – General aptitude</admissions:eligibilty>
         <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-04T14:00:00</admissions:examDate>
+        <admissions:examName>PostGraduate Entrance Examination (PGEE)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCND>
@@ -737,6 +788,7 @@ b) Studied at a Jawahar Navodaya Vidyalaya (JNV)  from 6th to 12th class.
 c) Qualified for the UDAAN scheme of CBSE for girls.
 Note: Candidates applying through UGEE mode are not eligible to apply through the SPEC mode.</admissions:eligibilty>
         <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-04T09:00:00</admissions:examDate>
+        <admissions:examName>Special Channel of Admission (SPEC)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</admissions:forCND>
@@ -761,6 +813,7 @@ Note: Candidates applying through UGEE mode are not eligible to apply through th
 a) SUPR – Subject Proficiency test for 60 minutes.
 b) REAP – Research Aptitude test for 120 minutes.
 Shortlisting: Applicants will be filtered based on the SUPR score, and then ranked on REAP score in order to shortlist for the interview. There will be negative marking of 25% in both the sections.</admissions:examDetails>
+        <admissions:examName>Undergraduate Entrance Examination (UGEE)</admissions:examName>
         <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</admissions:forCHD>
         <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</admissions:forCLD>
         <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</admissions:forCND>
