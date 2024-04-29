@@ -8,7 +8,7 @@ import {
     Routes,
     Route,
 } from "react-router-dom";
-import Dashboard from "./components/Dashboard";
+import Dashboard from "./components/Tabs";
 import About from "./components/about";
 import Eligibilty from "./components/Eligibilty";
 import Programmes from "./components/programmes";

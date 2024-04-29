@@ -7,14 +7,9 @@ import "../App.css";
 const Programmes = () => {
     return (
         <div
-            // style={{
-            //     display: "flex",
-            //     justifyContent: "centre",
-            //     alignItems: "centre",
-            //     height: "100vh",
-            // }}
+           
         >
-            <h1>Programmes offered!</h1>
+        <div> <h1 className='h1'>Programmes offered!</h1> </div> 
             <Tabs>
             <div label="IIIT B">
             IIIT <em>Bangalore</em>!
