@@ -39,26 +39,29 @@ public class AdmissionsRepo {
 	"?program a <"+namespace+"Programmes>;<"+
            namespace+ "programmeName> ?programmeName;<"+
             namespace+"programmeDuration> ?programmeDuration;<"+
-            namespace+"creditRequirements> ?courseCredits;<"+
-            namespace+"programmeInTake> ?programmeInTake;<"+
-            namespace+"scholarType> ?scholarType;<"+
-            namespace+"requiresCourseFees> ?fees . "+
+            namespace+"creditRequirements> ?courseCredits;"+
+            "OPTIONAL { ?program <"+namespace+"programmeInTake> ?programmeInTake }"+
+            "OPTIONAL { ?program <"+namespace+"scholarType> ?scholarType }"+
+            "OPTIONAL { ?program <"+namespace+"requiresCourseFees> ?fees . "+
                 "?fees <"+namespace+"courseFees> ?courseFees"+
-        "} ORDER BY ?programmeName";
+        "}} ORDER BY ?programmeName";
         Query query= QueryFactory.create(queryStr);
         Map<String, List<Map<String, Object>>>  jsonArray =sparql.executeQuery(model,query);
         return jsonArray;
     }
 
     public Map<String, List<Map<String, Object>>>  fetchInstituteDetails(Model model){
-        String queryStr= prefix+ "SELECT ?program ?Name ?emailAddress ?address ?phone " +
+        String queryStr=prefix+"SELECT ?program ?address ?Name ?emailAddress ?phone " +
                 "WHERE{ " +
-                "?program a <"+namespace+"Institute>;<" +
-                namespace+"instituteName> ?Name;<" +
+                "?program a <"+namespace+"Institute>;<"+
                 namespace+"address> ?address;<" +
-                namespace+"requiresContactInfo> ?contact ." +
+                namespace+"instituteName> ?Name;"+
+                "OPTIONAL { ?program <"+namespace+"requiresContactInfo> ?contact ." +
                 "?contact <"+namespace+"emailAddress> ?emailAddress;<" +
-                namespace+"phone> ?phone " +
+                namespace+"phone> ?phone }" +
+                "OPTIONAL { ?program <" +
+                namespace+"emailAddress> ?emailAddress" +"} OPTIONAL { ?program <" +
+                namespace+"phone> ?phone }"+
                 "}";
         Query query= QueryFactory.create(queryStr);
         Map<String, List<Map<String, Object>>>  jsonArray =sparql.executeQuery(model,query);
