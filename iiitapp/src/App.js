@@ -9,9 +9,11 @@ import {
     Route,
 } from "react-router-dom";
 import Dashboard from "./components/Tabs";
-import About from "./components/about";
+import Departments from "./components/Departments";
+import Institute from "./components/Institute";
 import Eligibilty from "./components/Eligibilty";
 import Programmes from "./components/programmes";
+import SelectionProcedure from "./components/SelectionProcedure";
 
 function App() {
     return (
@@ -19,8 +21,8 @@ function App() {
         <Router>
             <Navbar />
             <Routes>
-                <Route path="/dashboard" element={<Dashboard />} />
-                <Route path="/about" element={<About />} />
+                <Route path="/institute" element={<Institute />} />
+                <Route path="/departments" element={<Departments />} />
                 <Route
                     path="/eligibilty"
                     element={<Eligibilty/>}
@@ -28,6 +30,10 @@ function App() {
                 <Route
                     path="/programmes"
                     element={<Programmes/>}
+                />
+                <Route
+                    path="/selectionProcedure"
+                    element={<SelectionProcedure/>}
                 />
             </Routes>
         </Router>

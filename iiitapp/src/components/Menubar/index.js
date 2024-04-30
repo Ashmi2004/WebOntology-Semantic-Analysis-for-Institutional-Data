@@ -10,17 +10,20 @@ const Navbar = () => {
                 <Bars />
 
                 <NavMenu>
-                    <NavLink to="/about" >
-                        About
+                    <NavLink to="/institute" >
+                        Institute
                     </NavLink>
-                    <NavLink to="/dashboard" >
-                        Dashboard
+                    <NavLink to="/departments" >
+                        Departments
                     </NavLink>
-                    <NavLink to="/programmes" activeStyle>
+                    <NavLink to="/programmes">
                        Programmes
                     </NavLink>
-                    <NavLink to="/eligibilty" activeStyle>
+                    <NavLink to="/eligibilty">
                         Eligibilty
+                    </NavLink>
+                    <NavLink to="/selectionProcedure">
+                        Selection Procedure
                     </NavLink>
                     
                 </NavMenu>
