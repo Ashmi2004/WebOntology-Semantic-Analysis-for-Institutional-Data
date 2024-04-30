@@ -22,6 +22,7 @@
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+  padding: 40%;
 }
 
 .App-link {
@@ -40,6 +41,7 @@
   border-bottom: 1px solid #c6d9f7;
   border-radius: 2%;
   padding-left: 0;
+  border-block-start-color: #66cccc; 
 }
 
 .tab-list-item {
@@ -47,18 +49,24 @@
   list-style: none;
   margin-bottom: -1px;
   padding: 0.5rem 0.75rem;
-  width:calc(95% / 3);
+  width: calc(95% / 3);
+  font-weight: bold;
+  font-size: 16px; /* Font size suggestion */
+  color: #000000; /* Text color suggestion */
+  border-bottom: solid #66cccc;
 }
 
 .tab-list-active {
   background-color: white;
-  border: solid #c6d9f7;
+  border: solid #66cccc; /* Slightly lighter shade of cyan for border */
   border-width: 3px 3px 0 3px;
   border-top-left-radius: 5%;
   border-top-right-radius: 5%;
   padding-top: 1%;
-  border-block-start-color: #c6d9f7;
+  border-block-start-color: #66cccc; /* Slightly lighter shade of cyan for top border */
+  border-bottom:white;
 }
+
 .title {
   padding-left: 40%;
 
