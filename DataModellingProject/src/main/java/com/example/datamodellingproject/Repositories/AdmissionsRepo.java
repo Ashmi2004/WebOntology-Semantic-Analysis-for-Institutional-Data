@@ -86,9 +86,11 @@ public class AdmissionsRepo {
     }
 
     public Map<String, List<Map<String, Object>>>  fetchProgrammeSelectionProcedure(Model model){
-        String queryStr= prefix+ "SELECT ?program ?examDate ?examName ?applicationURL ?StartDate ?Deadline ?applicationFees " +
+        String queryStr= prefix+ "SELECT ?program ?programmeName ?examDate ?examName ?applicationURL ?StartDate ?Deadline ?applicationFees " +
                 "WHERE{ " +
-                "?program a <"+namespace+"Programmes>; OPTIONAL { ?program <" +
+                "?program a <"+namespace+"Programmes>;<"+
+                namespace+"programmeName> ?programmeName;" +
+                "OPTIONAL { ?program <" +
                 namespace+"requiresOnlineApplication> ?onlineApp ." +
                 "?onlineApp <"+namespace+"applicationURL> ?applicationURL;<" +
                 namespace+"applicationOpening> ?StartDate;<" +

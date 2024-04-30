@@ -1,26 +1,122 @@
-import React from 'react'
+
+import React, { useEffect, useState } from 'react';
 import Tabs from "./Tabs";
 import "../App.css";
+import HttpService from '../services/HttpService';
+import webServerUrl from '../configurations/WebServer';
 
-const SelectionProcedure = () => {
+function SelectionProcedure() {
+
+  const [SelProc, setSelProc] = useState([]);
+
+  const pageStyle = {
+    backgroundColor: 'white',
+  };
+  
+  useEffect(() => {
+    const fetchDepartments = async () => {
+      try {
+        const url = webServerUrl + "/selectionProcedure";
+        const response = await HttpService('GET', url);
+        console.log(response);
+        setSelProc(response.data);
+      } catch (error) {
+        console.error("Error fetching SelProc:", error);
+      }
+    };
+
+    fetchDepartments();
+  }, []); 
+
+  
+  const renderIIITBSelProc = () => {
+
+    const iiitbSelec = SelProc["iiitb"];
+    return (
+      <div className="d-flex flex-row">
+           <table class="table table-bordered">
+          <thead>
+            <tr>
+              <th scope="col">No.</th>
+              <th scope="col">Program Name</th>
+              <th scope="col">Application Url</th>
+              <th scope="col">Application Start Date</th>
+              <th scope="col">Application End Date</th>
+              <th scope="col">Application Fees</th>
+
+            </tr>
+          </thead>
+        {iiitbSelec && iiitbSelec.map((SelProc, index) => (
+          <tbody>
+            <tr>
+              <th scope="row">{index}</th>
+              <td>{SelProc.programmeName}</td>
+              <td>{SelProc.applicationURL}</td>
+              <td>{SelProc.StartDate}</td>
+              <td>{SelProc.Deadline}</td>
+              <td>{SelProc.applicationFees}</td>
+            </tr>
+          </tbody>
+      
+        ))}
+          </table>
+      </div>
+    );
+  };
+
+  const renderIIITHSelProc = () => {
+    const iiithSelec=SelProc["iiith"];
+    return(
+        <div className="d-flex flex-row">
+            <table class="table table-bordered">
+          <thead>
+            <tr>
+            <th scope="col">No.</th>
+              <th scope="col">Program Name</th>
+              <th scope="col">Exam Name</th>
+              <th scope="col">Application Url</th>
+              <th scope="col">Application Start Date</th>
+              <th scope="col">Application End Date</th>
+              <th scope="col">Application Fees</th>
+            </tr>
+          </thead>
+        {iiithSelec && iiithSelec.map((SelProc, index) => (
+          <tbody>
+            <tr>
+              <th scope="row">{index}</th>
+              <td>{SelProc.programmeName}</td>
+              <td>{SelProc.examName}</td>
+              <td>{SelProc.applicationURL}</td>
+              <td>{SelProc.StartDate}</td>
+              <td>{SelProc.Deadline}</td>
+              <td>{SelProc.applicationFees}</td>
+            </tr>
+          </tbody>
+      
+        ))}
+          </table>
+      </div>
+    );
+  };
+
+  const renderIIITDSelProc = () => {
+  };
+
   return (
-    <div>
-        {/* <div className="title"> 
-            <h1 className='h1'>Programmes offered!</h1> 
-        </div>  */}
-        <Tabs>
-            <div label="IIIT Bangalore">
-                IIIT <em>Bangalore</em>!
-            </div>
-            <div label="IIIT H">
-                IIIT <em>Hyderabad</em>!
-            </div>
-            <div label="IIIT D">
-                IIIT <em>Delhi</em>!
-            </div>
-        </Tabs>
+    <div style={pageStyle}>
+      <Tabs>
+        <div label="IIIT Bangalore">
+          {renderIIITBSelProc()}
+        </div>
+        <div label="IIIT H">
+          {renderIIITHSelProc()}
+        </div>
+        <div label="IIIT D">
+          {renderIIITDSelProc()}
+        </div>
+      </Tabs>
     </div>
-  )
+  );
 }
 
-export default SelectionProcedure
+export default SelectionProcedure;

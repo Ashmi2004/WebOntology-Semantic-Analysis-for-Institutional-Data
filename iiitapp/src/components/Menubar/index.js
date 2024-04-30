@@ -6,7 +6,9 @@ import {Nav,NavLink,Bars,NavMenu, NavBtn,NavBtnLink} from "./Menubar";
 const Navbar = () => {
     return (
         <>
+            
             <Nav>
+                <h1 className="h1">Jignyasa</h1>
                 <Bars />
 
                 <NavMenu>

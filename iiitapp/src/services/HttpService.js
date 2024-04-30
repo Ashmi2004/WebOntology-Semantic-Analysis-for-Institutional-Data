@@ -18,15 +18,5 @@ const HttpService = async(method,url) => {
       
 }
 
-// const handleHttpError =(error)=>{
-//     if (error.response) {
-//         if(error.response.status===401)
-//             alert(error.response.data.message);
-//         else
-//             console.log(error.response.data.message);
-//     } else {
-//         console.log(error.message);
-//     }
-// }
 
 export default HttpService

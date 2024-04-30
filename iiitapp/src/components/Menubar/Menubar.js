@@ -5,13 +5,11 @@ import styled from "styled-components";
 
 export const Nav = styled.nav`
     background:  #ccd9ed;
-    height: 85px;
+    height: 95px;
     display: flex;
     justify-content: space-between;
     padding: 0.2rem calc((100vw - 1000px) / 2);
     z-index: 12;
-    /* Third Nav */
-    /* justify-content: flex-start; */
 `;
 
 export const NavLink = styled(Link)`
@@ -24,7 +22,7 @@ export const NavLink = styled(Link)`
     height: 100%;
     cursor: pointer;
     &.active {
-        color: #000000;
+        color: #565758;
     }
 `;
 
