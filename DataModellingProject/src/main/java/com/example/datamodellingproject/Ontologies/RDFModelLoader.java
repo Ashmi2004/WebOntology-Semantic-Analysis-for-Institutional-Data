@@ -63,11 +63,14 @@ public class RDFModelLoader {
         Resource admissionIIITHydClass = model.createResource(iiith+"AdmissionIIITHyd");
         Resource programmesClass = model.createResource(iiitb+"Programmes");
         Resource ProgrammesClass = model.createResource(iiith+"Programmes");
+        Resource modesClass = model.createResource(iiith+"Modes");
+        Resource onlineApplication = model.createResource(iiitb+"OnlineApplication");
 
 
         model.add(departmentClass , OWL.equivalentClass, disciplinesClass);
         model.add(instituteClass , OWL.equivalentClass, admissionIIITHydClass);
         model.add(programmesClass , OWL.equivalentClass, ProgrammesClass);
+        model.add(modesClass , OWL.equivalentClass, onlineApplication);
         return model;
     }
 
@@ -106,6 +109,8 @@ public class RDFModelLoader {
         Property deptName = model.createProperty(iiitb+"deptName");
         Property  disciplineName= model.createProperty(iiith+"disciplineName");
         Property programmeName = model.createProperty(iiitb+"programmeName");
+        Property  interviewDate= model.createProperty(iiith+"interviewDate");
+        Property examDate = model.createProperty(iiith+"examDate");
         Property  programmeNameH= model.createProperty(iiith+"programmeName");
 
         model.add(address,OWL.sameAs,instituteAddress);
@@ -124,6 +129,7 @@ public class RDFModelLoader {
         model.add(instituteName,OWL.sameAs,InstituteName);
         model.add(deptName,OWL.sameAs,disciplineName);
         model.add(programmeName,OWL.sameAs,programmeNameH);
+
 
         return model;
     }

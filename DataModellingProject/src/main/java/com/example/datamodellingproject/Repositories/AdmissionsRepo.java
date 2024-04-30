@@ -60,7 +60,8 @@ public class AdmissionsRepo {
                 "?contact <"+namespace+"emailAddress> ?emailAddress;<" +
                 namespace+"phone> ?phone }" +
                 "OPTIONAL { ?program <" +
-                namespace+"emailAddress> ?emailAddress" +"} OPTIONAL { ?program <" +
+                namespace+"emailAddress> ?emailAddress" +"} " +
+                "OPTIONAL { ?program <" +
                 namespace+"phone> ?phone }"+
                 "}";
         Query query= QueryFactory.create(queryStr);
@@ -85,18 +86,23 @@ public class AdmissionsRepo {
     }
 
     public Map<String, List<Map<String, Object>>>  fetchProgrammeSelectionProcedure(Model model){
-        String queryStr= prefix+ "SELECT ?programmeName ?examDetails ?applicationURL ?StartDate ?Deadline ?applicationFees " +
+        String queryStr= prefix+ "SELECT ?program ?examDate ?examName ?applicationURL ?StartDate ?Deadline ?applicationFees " +
                 "WHERE{ " +
-                "?program a <"+namespace+"Programmes>;<" +
-                namespace+"programmeName> ?programmeName;<" +
-                namespace+"examDetails> ?examDetails;<" +
+                "?program a <"+namespace+"Programmes>; OPTIONAL { ?program <" +
                 namespace+"requiresOnlineApplication> ?onlineApp ." +
                 "?onlineApp <"+namespace+"applicationURL> ?applicationURL;<" +
                 namespace+"applicationOpening> ?StartDate;<" +
                 namespace+"applicationDeadline> ?Deadline;<" +
                 namespace+"applicationFees> ?applicationFees " +
-                "} " +
-                "ORDER BY ?programmeName";
+                "} OPTIONAL { ?program <" +
+                namespace1+"admittedBy> ?admittedBy ."+
+                "?admittedBy <"+namespace1+"examName> ?examName; <"+
+                namespace1+"admissionLink> ?applicationURL; <"+
+                namespace1+"formOpenDate> ?StartDate;<"+
+                namespace1+"formClosingDate> ?Deadline;<"+
+                namespace1+"admissionFees> ?applicationFees "+
+                "}} " +
+                "ORDER BY ?program";
         Query query= QueryFactory.create(queryStr);
         Map<String, List<Map<String, Object>>>  jsonArray =sparql.executeQuery(model,query);
         return jsonArray;
