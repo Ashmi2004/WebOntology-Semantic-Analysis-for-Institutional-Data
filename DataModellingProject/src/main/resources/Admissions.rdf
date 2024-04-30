@@ -961,7 +961,7 @@
         <admissions:offers rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#admissionIIITB"/>
         <admissions:requiresContactInfo rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#contactInfo"/>
         <admissions:address>Electronic City, Bangalore</admissions:address>
-        <admissions:instituteName>IIIT Bangalore</admissions:instituteName>
+        <admissions:instituteName>International Institute of Information Technology, Bangalore</admissions:instituteName>
     </owl:NamedIndividual>
     
 
