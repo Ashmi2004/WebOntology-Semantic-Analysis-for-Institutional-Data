@@ -1,5 +1,6 @@
 package com.example.datamodellingproject.Services;
 
+//import com.example.datamodellingproject.Ontologies.RDFModelLoader;
 import com.example.datamodellingproject.Ontologies.RDFModelLoader;
 import com.example.datamodellingproject.Repositories.AdmissionsRepo;
 import lombok.RequiredArgsConstructor;
@@ -16,6 +17,7 @@ public class AdmissionsService {
     @Autowired
     private final AdmissionsRepo admissionsRepo;
     private final RDFModelLoader rdfModelLoader;
+//    private final RDFModelLoader rdfModelLoader;
 
     public Map<String, List<Map<String, Object>>>  fetchDepartments(){
         Map<String, List<Map<String, Object>>>  jsonObjectList=null;

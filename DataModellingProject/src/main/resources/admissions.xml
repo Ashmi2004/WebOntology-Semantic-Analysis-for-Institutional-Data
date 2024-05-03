@@ -1,0 +1,224 @@
+<admissions xmlns="file:///src/main/resources" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Data>
+    <Classes>
+      <class>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments</src>
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline</dest>
+      </class>
+      <class>
+      <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments</src>
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Departments</dest>
+      </class>
+
+
+      <class>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute</src>
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#AdmissionIIITHyd</dest>
+      </class>
+        <class>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute</src>s
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Admissions</dest>
+      </class>
+
+      <class>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes</src>
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Programmes</dest>
+      </class>
+      <class>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes</src>
+        <relation>OWL.equivalentClass</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Programs</dest>
+      </class>
+      
+
+    </Classes>
+
+    <Properties>
+    
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#address</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstituteAddress</dest>
+      </property>
+            <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#address</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#address</dest>
+      </property>
+
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#emailAddress</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstituteEmail</dest>
+      </property>
+            <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#emailAddress</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#emailInfo</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phone</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstitutePhone</dest>
+      </property>
+            <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phone</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#phone</dest>
+      </property>
+
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationFees</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#admissionFees</dest>
+      </property>
+            <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationFees</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#applicationFees</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationURL</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#admissionLink</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationURL</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#applicationURL</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#creditRequirements</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#courseCredit</dest>
+      </property>
+            <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#creditRequirements</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#creditRequirements</dest>
+      </property>
+
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFees</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#couseFees</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFees</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#programFees</dest>
+      </property>
+
+       <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeDuration</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#duration</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeDuration</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#programDuration</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#highestQualification</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#eligibility</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#highestQualification</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#highestQualification</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#examDetails</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#examDetails</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#examDetails</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#examDetails</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#hasIntake</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#programmeInTake</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#hasIntake</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#programIntake</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationDeadline</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#formClosingDate</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationDeadline</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#applicationDeadline</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationOpening</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#formOpenDate</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#applicationOpening</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AcceptanceDate</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#InstituteName</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#instituteName</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#deptName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#disciplineName</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#deptName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#deptName</dest>
+      </property>
+
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#programmeName</dest>
+      </property>
+      <property>
+        <src>http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeName</src>
+        <relation>OWL.sameAs</relation>
+        <dest>http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#programName</dest>
+      </property>
+
+    </Properties>
+  </Data>
+</admissions>

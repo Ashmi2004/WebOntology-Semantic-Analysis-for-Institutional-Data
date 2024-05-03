@@ -1,5 +1,6 @@
 package com.example.datamodellingproject.Ontologies;
 
+import com.example.datamodellingproject.Utilities.XMLMapper;
 import jakarta.annotation.PostConstruct;
 import lombok.Getter;
 import lombok.Setter;
@@ -23,6 +24,7 @@ public class RDFModelLoader {
     String resourceFolderPath = "src/main/resources/";
     String iiitbRDF = resourceFolderPath+"Admissions.rdf";
     String iiithRDF = resourceFolderPath+"admissions.owl";
+    private XMLMapper xmlMapper;
 
     @PostConstruct
     public void init() throws IOException {
@@ -38,9 +40,17 @@ public class RDFModelLoader {
         Model admissionIIITH = ModelFactory.createDefaultModel();
         admissionIIITH.read(iiithRDF);
 
-        Model model=ModelFactory.createUnion(admissionIIITB, admissionIIITH);
+        Model admissionIIITD = ModelFactory.createDefaultModel();
+        admissionIIITD.read("src/main/resources/IIITD.rdf");
 
-        model=addPropertyEquivalence(addClassEquivalence(model));
+        Model model_temp=ModelFactory.createUnion(admissionIIITB, admissionIIITH);
+        Model model=ModelFactory.createUnion(model_temp, admissionIIITD);
+
+//        Model model=ModelFactory.createUnion(admissionIIITB, admissionIIITH);
+
+        model = xmlMapper.mapXML(model);
+
+//        model=addPropertyEquivalence(addClassEquivalence(model));
 
         // Write the merged model to an RDF file
         writeModelToFile(model, "mapping.rdf");
@@ -138,16 +148,12 @@ public class RDFModelLoader {
         try{
             String resourceFolderPath = "src/main/resources/";
 
-            // Construct the absolute file path
             String absoluteFilePath = resourceFolderPath + fileName;
 
-            // Create an output stream for the file
             OutputStream outputStream = new FileOutputStream(absoluteFilePath);
 
-            // Write the model to the file
             model.write(outputStream, "RDF/XML");
 
-            // Close the output stream
             outputStream.close();
 
             System.out.println("Model written to: " + absoluteFilePath);

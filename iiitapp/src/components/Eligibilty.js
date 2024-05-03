@@ -1,37 +1,3 @@
-// import React from "react";
-// import Tabs from "./Tabs";
-// import "../App.css";
-
-// function Eligibilty () {
-
-//     const [eligibilty, setEligibilty] = useState([]);
-
-//     const pageStyle = {
-//       backgroundColor: '#E0FFFF', // bg-cyan-100 color
-//       minHeight: '100vh' // Ensure the content fills the entire viewport height
-//     };
-
-//     return (
-//         <div>
-//             {/* <h1>Dashboard</h1> */}
-//             <Tabs>
-//                 <div label="IIIT Bangalore">
-//                     IIIT <em>Bangalore</em>!
-//                 </div>
-//                 <div label="IIIT H">
-//                     IIIT <em>Hyderabad</em>!
-//                 </div>
-//                 <div label="IIIT D">
-//                     IIIT <em>Delhi</em>!
-//                 </div>
-//             </Tabs>
-//         </div>
-//     );
-// }
-
-// export default Eligibilty;
-
-
 
 import React, { useEffect, useState } from 'react';
 import Tabs from "./Tabs";
@@ -45,6 +11,7 @@ function Eligibilty() {
 
   const pageStyle = {
     backgroundColor: 'white',
+    minHeight: '100vh',
   };
   
   useEffect(() => {
@@ -68,7 +35,7 @@ function Eligibilty() {
 
     const iiitbElig = eligibilty["iiitb"];
     return (
-      <div className="d-flex flex-row">
+      <div className="d-flex flex-row" style={{margin:'4%'}}>
            <table class="table table-bordered">
           <thead>
             <tr>
@@ -95,7 +62,7 @@ function Eligibilty() {
   const renderIIITHEligibilty = () => {
     const iiithElig=eligibilty["iiith"];
     return(
-        <div className="d-flex flex-row">
+        <div className="d-flex flex-row" style={{margin:'4%'}}>
             <table class="table table-bordered">
           <thead>
             <tr>

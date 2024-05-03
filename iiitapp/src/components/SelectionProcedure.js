@@ -33,10 +33,10 @@ function SelectionProcedure() {
 
     const iiitbSelec = SelProc["iiitb"];
     return (
-      <div className="d-flex flex-row">
+      <div className="d-flex flex-row" style={{margin:'4%'}}>
            <table class="table table-bordered">
-          <thead>
-            <tr>
+          <thead className='thead-dark'>
+            <tr >
               <th scope="col">No.</th>
               <th scope="col">Program Name</th>
               <th scope="col">Application Url</th>
@@ -67,7 +67,7 @@ function SelectionProcedure() {
   const renderIIITHSelProc = () => {
     const iiithSelec=SelProc["iiith"];
     return(
-        <div className="d-flex flex-row">
+        <div className="d-flex flex-row" style={{margin:'4%'}}>
             <table class="table table-bordered">
           <thead>
             <tr>

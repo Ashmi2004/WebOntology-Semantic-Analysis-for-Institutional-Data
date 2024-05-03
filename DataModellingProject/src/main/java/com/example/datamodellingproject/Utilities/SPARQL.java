@@ -23,6 +23,8 @@ public class SPARQL {
     private final static String namespace="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#";
     private final static String namespaceIIITH="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#";
 
+    private final static String namespaceIIITD="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#";
+
     public Map<String, List<Map<String, Object>>>  executeQuery(Model model, Query query) {
         Reasoner reasoner = ReasonerRegistry.getOWLReasoner();
         reasoner = reasoner.bindSchema(model);
@@ -85,7 +87,9 @@ public class SPARQL {
             return "iiitb";
         } else if (programUri.startsWith(namespaceIIITH)) {
             return "iiith";
-        } else {
+        } else if (programUri.startsWith(namespaceIIITD)) {
+            return "iiitd";
+        }else {
             // Handle other cases if necessary
             return null;
         }
