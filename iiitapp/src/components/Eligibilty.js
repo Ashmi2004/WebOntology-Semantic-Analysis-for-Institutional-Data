@@ -36,7 +36,7 @@ function Eligibilty() {
     const iiitbElig = eligibilty["iiitb"];
     return (
       <div className="d-flex flex-row" style={{margin:'4%'}}>
-           <table class="table table-bordered">
+           <table className="table table-bordered">
           <thead>
             <tr>
               <th scope="col">No.</th>
@@ -45,7 +45,7 @@ function Eligibilty() {
             </tr>
           </thead>
         {iiitbElig && iiitbElig.map((eligibilty, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{eligibilty.programmeName}</td>
@@ -63,7 +63,7 @@ function Eligibilty() {
     const iiithElig=eligibilty["iiith"];
     return(
         <div className="d-flex flex-row" style={{margin:'4%'}}>
-            <table class="table table-bordered">
+            <table className="table table-bordered">
           <thead>
             <tr>
               <th scope="col">No.</th>
@@ -72,7 +72,7 @@ function Eligibilty() {
             </tr>
           </thead>
         {iiithElig && iiithElig.map((eligibilty, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{eligibilty.programmeName}</td>
@@ -87,6 +87,30 @@ function Eligibilty() {
   };
 
   const renderIIITDEligibilty = () => {
+    const iiitdElig=eligibilty["iiitd"];
+    return(
+        <div className="d-flex flex-row" style={{margin:'4%'}}>
+            <table className="table table-bordered">
+          <thead>
+            <tr>
+              <th scope="col">No.</th>
+              <th scope="col">Program Name</th>
+              <th scope="col">Eligibility</th>
+            </tr>
+          </thead>
+        {iiitdElig && iiitdElig.map((eligibilty, index) => (
+          <tbody key={index}>
+            <tr>
+              <th scope="row">{index}</th>
+              <td>{eligibilty.programmeName}</td>
+              <td>{eligibilty.eligibility}</td>
+            </tr>
+          </tbody>
+      
+        ))}
+          </table>
+      </div>
+    );
   };
 
   return (

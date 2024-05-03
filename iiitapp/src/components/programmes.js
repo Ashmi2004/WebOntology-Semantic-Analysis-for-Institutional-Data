@@ -34,7 +34,7 @@ function Programmes() {
     const iiitbProg = Prog["iiitb"];
     return (
       <div className="d-flex flex-row">
-           <table class="table table-bordered">
+           <table className="table table-bordered">
           <thead>
             <tr>
               <th scope="col">No.</th>
@@ -48,7 +48,7 @@ function Programmes() {
             </tr>
           </thead>
         {iiitbProg && iiitbProg.map((Prog, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{Prog.programmeName}</td>
@@ -70,7 +70,7 @@ function Programmes() {
     const iiithProg=Prog["iiith"];
     return(
         <div className="d-flex flex-row">
-            <table class="table table-bordered">
+            <table className="table table-bordered">
           <thead>
             <tr>
             <th scope="col">No.</th>
@@ -80,7 +80,7 @@ function Programmes() {
             </tr>
           </thead>
         {iiithProg && iiithProg.map((Prog, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{Prog.programmeName}</td>
@@ -96,6 +96,32 @@ function Programmes() {
   };
 
   const renderIIITDProg = () => {
+    const iiitdProg=Prog["iiitd"];
+    return(
+        <div className="d-flex flex-row">
+            <table className="table table-bordered">
+          <thead>
+            <tr>
+            <th scope="col">No.</th>
+              <th scope="col">Program Name</th>
+              <th scope="col">Duration</th>
+              <th scope="col">Credit Requirements</th>
+            </tr>
+          </thead>
+        {iiitdProg && iiitdProg.map((Prog, index) => (
+          <tbody key={index}>
+            <tr>
+              <th scope="row">{index}</th>
+              <td>{Prog.programmeName}</td>
+              <td>{Prog.programmeDuration}</td>
+              <td>{Prog.courseCredits}</td>
+            </tr>
+          </tbody>
+      
+        ))}
+          </table>
+      </div>
+    );
   };
 
   return (

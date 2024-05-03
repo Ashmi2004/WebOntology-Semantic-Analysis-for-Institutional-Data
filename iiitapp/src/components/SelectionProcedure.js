@@ -34,7 +34,7 @@ function SelectionProcedure() {
     const iiitbSelec = SelProc["iiitb"];
     return (
       <div className="d-flex flex-row" style={{margin:'4%'}}>
-           <table class="table table-bordered">
+           <table className="table table-bordered">
           <thead className='thead-dark'>
             <tr >
               <th scope="col">No.</th>
@@ -47,7 +47,7 @@ function SelectionProcedure() {
             </tr>
           </thead>
         {iiitbSelec && iiitbSelec.map((SelProc, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{SelProc.programmeName}</td>
@@ -68,7 +68,7 @@ function SelectionProcedure() {
     const iiithSelec=SelProc["iiith"];
     return(
         <div className="d-flex flex-row" style={{margin:'4%'}}>
-            <table class="table table-bordered">
+            <table className="table table-bordered">
           <thead>
             <tr>
             <th scope="col">No.</th>
@@ -81,7 +81,7 @@ function SelectionProcedure() {
             </tr>
           </thead>
         {iiithSelec && iiithSelec.map((SelProc, index) => (
-          <tbody>
+          <tbody key={index}>
             <tr>
               <th scope="row">{index}</th>
               <td>{SelProc.programmeName}</td>
@@ -100,6 +100,38 @@ function SelectionProcedure() {
   };
 
   const renderIIITDSelProc = () => {
+    const iiitdSelec=SelProc["iiitd"];
+    return(
+        <div className="d-flex flex-row" style={{margin:'4%'}}>
+            <table className="table table-bordered">
+          <thead>
+            <tr>
+            <th scope="col">No.</th>
+              <th scope="col">Program Name</th>
+              <th scope="col">Exam Name</th>
+              <th scope="col">Application Url</th>
+              <th scope="col">Application Start Date</th>
+              <th scope="col">Application End Date</th>
+              <th scope="col">Application Fees</th>
+            </tr>
+          </thead>
+        {iiitdSelec && iiitdSelec.map((SelProc, index) => (
+          <tbody key={index}>
+            <tr>
+              <th scope="row">{index}</th>
+              <td>{SelProc.programmeName}</td>
+              <td>{SelProc.examName}</td>
+              <td>{SelProc.applicationURL}</td>
+              <td>{SelProc.StartDate}</td>
+              <td>{SelProc.Deadline}</td>
+              <td>{SelProc.applicationFees}</td>
+            </tr>
+          </tbody>
+      
+        ))}
+          </table>
+      </div>
+    );
   };
 
   return (

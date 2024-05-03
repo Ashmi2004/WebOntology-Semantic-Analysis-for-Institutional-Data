@@ -74,6 +74,22 @@ function Departments() {
 
   const renderIIITDDepts = () => {
     // Render department data for IIIT Delhi
+    const iiitdDepts=dept["iiitd"];
+    return(
+      <div className="d-flex flex-row flex-wrap">
+      {/* Map over iiithDepts array and render department cards */}
+        {iiitdDepts && iiitdDepts.map((department, index) => (
+          <div key={index} className="mb-3" style={{ margin: '2%', maxWidth: '33.33%' }}>
+            <div className="card" style={{ width: '25rem', marginLeft: '2%', border: '2px solid #006666' }}>
+              <div className="card-body">
+                <h6 className="card-title">{department.DeptName}</h6>
+                {/* Optionally, render other department details */}
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    );
   };
 
   return (

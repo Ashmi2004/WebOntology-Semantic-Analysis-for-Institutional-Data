@@ -108,6 +108,41 @@ const Institute = () => {
 
       const renderIIITDDetails=()=>{
         const iiitd = institute["iiitd"];
+        if (!iiitd || iiitd.length === 0) {
+            console.log("details not received yet")
+            return null; // Return null if iiitb is undefined or empty
+        }
+        const { Name, address, emailAddress, phone } = iiitd[0]; // Assuming there's only one entry for iiitb
+
+        return (
+            <div>
+                <h1 className="text-center" style={{marginTop:'2%'}}>{Name}</h1>
+                <h5 style={{marginLeft:'5%',marginTop:'5%'}}>Reach out to us:</h5>
+                <div className="d-flex" style={{marginLeft:'5%',marginTop:'2%'}}>
+                    {/* Card for Location */}
+                    <div className="card mx-2" style={{ width: "18rem"}}>
+                        <div className="card-body">
+                            <h5 className="card-title">Location</h5>
+                            <p className="card-text">{address}</p>
+                        </div>
+                    </div>
+                    {/* Card for Email Address */}
+                    <div className="card mx-2" style={{ width: "18rem" }}>
+                        <div className="card-body">
+                            <h5 className="card-title">Email Address</h5>
+                            <p className="card-text">{emailAddress}</p>
+                        </div>
+                    </div>
+                    {/* Card for Phone */}
+                    <div className="card mx-2" style={{ width: "18rem" }}>
+                        <div className="card-body">
+                            <h5 className="card-title">Phone</h5>
+                            <p className="card-text">{phone}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        )
       }
 
     return (

@@ -109,8 +109,8 @@
     </rdfs:subClassOf>
   </owl:Class>
   <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Departments">
-    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Departments"/>
-    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
+    <owl:sameAs rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Departments"/>
+    <owl:sameAs rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Discipline"/>
     <rdfs:subClassOf>
       <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
     </rdfs:subClassOf>
@@ -248,14 +248,14 @@
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Admissions"/>
   </owl:Class>
   <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute">
-    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Admissions"/>
-    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#AdmissionIIITHyd"/>
+    <owl:sameAs rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Admissions"/>
+    <owl:sameAs rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#AdmissionIIITHyd"/>
   </owl:Class>
   <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Programmes">
-    <owl:equivalentClass>
+    <owl:sameAs>
       <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Programs"/>
-    </owl:equivalentClass>
-    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Programmes"/>
+    </owl:sameAs>
+    <owl:sameAs rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Programmes"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Institute"/>
   </owl:Class>
   <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-ML">
@@ -895,8 +895,12 @@
         >20</admissions:courseCredit>
         <admissions:admittedBy>
           <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Postgraduate_Entrance_Examination_(PGEE)">
-            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >30</admissions:forECE>
+            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >0</admissions:forCHD>
+            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-02-20T00:00:00</admissions:formOpenDate>
+            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-06-05T09:00:00</admissions:interviewDate>
             <admissions:admitsIn>
               <admissions:Programmes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research">
                 <admissions:programmeName>MS by Research</admissions:programmeName>
@@ -910,18 +914,22 @@
                 <admissions:admittedBy>
                   <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Standing_Committee">
                     <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
-                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >5</admissions:forCSE>
-                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >5</admissions:forCHD>
                     <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >1000</admissions:admissionFees>
+                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >5</admissions:forCSE>
+                    <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >5</admissions:forECE>
+                    <admissions:examName>Standing Committee</admissions:examName>
                     <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >5</admissions:forCND>
+                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >5</admissions:forCHD>
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                     <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >5</admissions:forCLD>
                     <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
+                    <admissions:admissionLink>https://pgadmissions.iiit.ac.in/standing-committee/</admissions:admissionLink>
                     <admissions:eligibilty>Programme 	Discipline 	Eligibility Criteria
 M.S or Ph.D
 Computer Science and Engineering (CSE) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths)
@@ -934,48 +942,29 @@ Computational Natural Sciences (CNS) 	M.Sc in fundamental sciences, M.E/M.Tech/B
 Spatial Informatics (SI) 	M.E/M.Tech/M.Sc all branches, MCA, MA (Geography)
 Cognitive Science 	BE/BTech/MBBS/MD/MA/MSc/MTech or equivalent degree in CogSci/Psychology/Linguistics/Philosophy/Sciences/related disciplines
 Human Sciences (HS) 	MPhil/M.A. in any discipline of the Humanities or Social Sciences; MPhil or M.Sc./M.S./M.Tech with research thesis; B.E./B.Tech with at least five years work experience</admissions:eligibilty>
-                    <admissions:examName>Standing Committee</admissions:examName>
-                    <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >5</admissions:forECE>
-                    <admissions:admissionLink>https://pgadmissions.iiit.ac.in/standing-committee/</admissions:admissionLink>
                   </admissions:Modes>
                 </admissions:admittedBy>
                 <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
               </admissions:Programmes>
             </admissions:admitsIn>
-            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >0</admissions:forCHD>
-            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-06-05T09:00:00</admissions:interviewDate>
-            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-            <admissions:examName>PostGraduate Entrance Examination (PGEE)</admissions:examName>
-            <admissions:eligibilty>Programme 	Discipline 	Eligibility Criteria 	Subject Test
-M.Tech
-Computer Science and Engineering (CSE) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
-Computer Science and Information Security (CSIS) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
-Computer Aided Structural Engineering (CASE) 	B.E/B.Tech in Civil Engineering 	Civil &amp; GA
-Product Design and Management (PDM) 	Bachelor’s degree in Engineering/Technology/Design/Science or Equivalent (4 year programme after 10+2) or Masters degree in Science/Computer Applications (2 year programme after 10+2+3) with a minimum of 60% or equivalent grade. Atleast one year experience in product development. 	CSE &amp; GA
-M.S or Ph.D
-Computer Science and Engineering (CSE)   [M.S], [Ph.D.] 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
-Electronics and Communication Engineering (ECE)   [M.S], [Ph.D.] 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	ECE &amp; GA
-Civil Engineering (CE)   [M.S], [Ph.D.] 	B.E/B.Tech in Civil Engineering 	Civil &amp; GA
-BioInformatics (BIO)  [M.S], [Ph.D.] 	M.Sc in fundamental sciences, M.E/M.Tech/B.E/B.Tech in CS/IT/Biotech/BioInformatics/BioMed, MCA 	 GA
-Ph.D
-Computational Linguistics (CL) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	GA
-Computational Natural Sciences (CNS) 	M.Sc in fundamental sciences, M.E/M.Tech/B.E/B.Tech in CS/IT/Biotech/BioInformatics/BioMed, MCA 	 GA
-Spatial Informatics (SI) 	M.E/M.Tech/M.Sc all branches, MCA, MA (Geography) 	 GA
-Cognitive Science (Cog.Sci.) 	BE/BTech/MBBS/MD/MA/MSc/MTech or equivalent degree in CogSci/Psychology/Linguistics/Philosophy/Sciences/related disciplines 	 GA
-Human Sciences (HS) 	M.A. in any discipline of the Humanities or Social Sciences;  M.Sc./M.S./M.Tech with research thesis; B.E./B.Tech with at least five years work experience 	None
-
-*GA – General aptitude</admissions:eligibilty>
             <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >0</admissions:forCND>
-            <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
-            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-05-04T14:00:00</admissions:examDate>
-            <admissions:admissionLink>https://pgadmissions.iiit.ac.in/pgee/</admissions:admissionLink>
+            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >2500</admissions:admissionFees>
             <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >0</admissions:forCLD>
+            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+            <admissions:admissionLink>https://pgadmissions.iiit.ac.in/pgee/</admissions:admissionLink>
+            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-05-04T14:00:00</admissions:examDate>
+            <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
+            <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >120</admissions:forCSE>
+            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >30</admissions:forECE>
+            <admissions:examName>PostGraduate Entrance Examination (PGEE)</admissions:examName>
+            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-04-05T23:59:59</admissions:formOpenDate>
             <admissions:admitsIn>
               <admissions:Programmes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MTech">
                 <admissions:programmeName>MTech</admissions:programmeName>
@@ -1008,14 +997,25 @@ Admission to PGSSP is based on the academic and professional record of applicant
                 <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
               </admissions:Programmes>
             </admissions:admitsIn>
-            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-04-05T23:59:59</admissions:formOpenDate>
-            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >2500</admissions:admissionFees>
-            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-02-20T00:00:00</admissions:formOpenDate>
-            <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >120</admissions:forCSE>
+            <admissions:eligibilty>Programme 	Discipline 	Eligibility Criteria 	Subject Test
+M.Tech
+Computer Science and Engineering (CSE) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
+Computer Science and Information Security (CSIS) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
+Computer Aided Structural Engineering (CASE) 	B.E/B.Tech in Civil Engineering 	Civil &amp; GA
+Product Design and Management (PDM) 	Bachelor’s degree in Engineering/Technology/Design/Science or Equivalent (4 year programme after 10+2) or Masters degree in Science/Computer Applications (2 year programme after 10+2+3) with a minimum of 60% or equivalent grade. Atleast one year experience in product development. 	CSE &amp; GA
+M.S or Ph.D
+Computer Science and Engineering (CSE)   [M.S], [Ph.D.] 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	CSE &amp; GA
+Electronics and Communication Engineering (ECE)   [M.S], [Ph.D.] 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	ECE &amp; GA
+Civil Engineering (CE)   [M.S], [Ph.D.] 	B.E/B.Tech in Civil Engineering 	Civil &amp; GA
+BioInformatics (BIO)  [M.S], [Ph.D.] 	M.Sc in fundamental sciences, M.E/M.Tech/B.E/B.Tech in CS/IT/Biotech/BioInformatics/BioMed, MCA 	 GA
+Ph.D
+Computational Linguistics (CL) 	B.E/B.Tech/M.E/M.Tech all branches, M.Sc, MCA, MA (Maths) 	GA
+Computational Natural Sciences (CNS) 	M.Sc in fundamental sciences, M.E/M.Tech/B.E/B.Tech in CS/IT/Biotech/BioInformatics/BioMed, MCA 	 GA
+Spatial Informatics (SI) 	M.E/M.Tech/M.Sc all branches, MCA, MA (Geography) 	 GA
+Cognitive Science (Cog.Sci.) 	BE/BTech/MBBS/MD/MA/MSc/MTech or equivalent degree in CogSci/Psychology/Linguistics/Philosophy/Sciences/related disciplines 	 GA
+Human Sciences (HS) 	M.A. in any discipline of the Humanities or Social Sciences;  M.Sc./M.S./M.Tech with research thesis; B.E./B.Tech with at least five years work experience 	None
+
+*GA – General aptitude</admissions:eligibilty>
           </admissions:Modes>
         </admissions:admittedBy>
         <admissions:admittedBy>
@@ -1041,26 +1041,27 @@ Admission to PGSSP is based on the academic and professional record of applicant
     >2024-05-20T00:00:00</j.0:applicationDeadline>
     <j.0:applyForProgramme>
       <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme">
-        <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-        >3</j.0:programmeDuration>
+        <j.0:examDetails>Applicants will have to write written exam, followed by an interview if selected.
+Applicants with good GATE score will be exempted from the written exam, and will appear directly for an interview.
+Shortlisting of applicants will be done based on their academic background and other details submitted by the applicants.</j.0:examDetails>
         <j.0:belongsToDept>
           <j.0:ECE rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept">
             <j.0:industryCollaborations>Qualcom</j.0:industryCollaborations>
             <j.0:deptName>Electronics and Communication Engineering</j.0:deptName>
             <j.0:offersProgrammes>
               <j.0:Ph.D. rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme">
-                <j.0:programmeName>PH.D.</j.0:programmeName>
-                <j.0:examDetails>Applicants to take either a national entrance examination, as specified by concerned research domains, or a domain-specific entrance examination at IIIT-Bangalore before the interview.</j.0:examDetails>
+                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >5</j.0:programmeDuration>
+                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >50</j.0:programmeInTake>
                 <j.0:highestQualification>Master’s degree (or equivalent), as well as have a good academic and, where applicable, technical track record.</j.0:highestQualification>
                 <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
                 <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >5</j.0:programmeDuration>
+                <j.0:scholarType>Residential</j.0:scholarType>
                 <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >20</j.0:creditRequirements>
-                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >50</j.0:programmeInTake>
-                <j.0:scholarType>Residential</j.0:scholarType>
+                <j.0:examDetails>Applicants to take either a national entrance examination, as specified by concerned research domains, or a domain-specific entrance examination at IIIT-Bangalore before the interview.</j.0:examDetails>
+                <j.0:programmeName>PH.D.</j.0:programmeName>
                 <j.0:belongsToDept>
                   <j.0:CSE rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept">
                     <j.0:industryCollaborations>IBM</j.0:industryCollaborations>
@@ -1068,13 +1069,6 @@ Admission to PGSSP is based on the academic and professional record of applicant
                     <j.0:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#phdProgramme"/>
                     <j.0:offersProgrammes>
                       <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE">
-                        <j.0:scholarType>Residential</j.0:scholarType>
-                        <j.0:examDetails>Admissions to the M.Tech. (CSE) programme is on the basis of performance in the GATE examination. GATE scores (valid as of June 1, 2024) in CS - Computer Science and Information Technology will be considered for admission to the M.Tech. (CSE) programme.
-
-There is no fixed cut-off of GATE scores for admissions. In 2023, M.Tech. (CSE) admission offers were made up to GATE score of 480. The GATE score cut-off for 2024 will vary depending upon the applications received.</j.0:examDetails>
-                        <j.0:creditRequirements rdf:datatype=
-                        "http://www.w3.org/2001/XMLSchema#int"
-                        >64</j.0:creditRequirements>
                         <j.0:highestQualification>65% in four-year bachelor's degree in engineering (i.e. B.E., B.Tech., or equivalent) in any one of the following (or equivalent) branches.
 
 Computer Science &amp; Engineering
@@ -1082,48 +1076,55 @@ Computer Engineering
 Information Technology
 Information Systems
 Electronics &amp; Communication Engineering</j.0:highestQualification>
-                        <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                        >150</j.0:programmeInTake>
+                        <j.0:creditRequirements rdf:datatype=
+                        "http://www.w3.org/2001/XMLSchema#int"
+                        >64</j.0:creditRequirements>
+                        <j.0:examDetails>Admissions to the M.Tech. (CSE) programme is on the basis of performance in the GATE examination. GATE scores (valid as of June 1, 2024) in CS - Computer Science and Information Technology will be considered for admission to the M.Tech. (CSE) programme.
+
+There is no fixed cut-off of GATE scores for admissions. In 2023, M.Tech. (CSE) admission offers were made up to GATE score of 480. The GATE score cut-off for 2024 will vary depending upon the applications received.</j.0:examDetails>
                         <j.0:programmeName>MTech CSE Programme</j.0:programmeName>
-                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-                        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
                         <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                         >2</j.0:programmeDuration>
+                        <j.0:scholarType>Residential</j.0:scholarType>
+                        <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                        >150</j.0:programmeInTake>
+                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+                        <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
                       </owl:NamedIndividual>
                     </j.0:offersProgrammes>
                     <j.0:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
                     <j.0:offersProgrammes>
                       <j.0:IntegratedMTech rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imtechProgrammeCSE">
+                        <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
+                        <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                        >5</j.0:programmeDuration>
                         <j.0:creditRequirements rdf:datatype=
                         "http://www.w3.org/2001/XMLSchema#int"
                         >160</j.0:creditRequirements>
-                        <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
-                        <j.0:scholarType>Residential</j.0:scholarType>
-                        <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
-                        <j.0:programmeName>Integrated MTech CSE Programme</j.0:programmeName>
-                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-                        <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                        >5</j.0:programmeDuration>
                         <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                         >80</j.0:programmeInTake>
+                        <j.0:programmeName>Integrated MTech CSE Programme</j.0:programmeName>
+                        <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
+                        <j.0:scholarType>Residential</j.0:scholarType>
+                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
                         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                       </j.0:IntegratedMTech>
                     </j.0:offersProgrammes>
                     <j.0:offersProgrammes>
                       <j.0:BTech rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE">
+                        <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
+                        <j.0:programmeName>BTech CSE Programme</j.0:programmeName>
                         <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                         >4</j.0:programmeDuration>
-                        <j.0:scholarType>Residential</j.0:scholarType>
-                        <j.0:programmeName>BTech CSE Programme</j.0:programmeName>
+                        <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
+                        <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                        >80</j.0:programmeInTake>
+                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
                         <j.0:creditRequirements rdf:datatype=
                         "http://www.w3.org/2001/XMLSchema#int"
                         >160</j.0:creditRequirements>
-                        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-                        <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
-                        <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                        >80</j.0:programmeInTake>
-                        <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
                         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+                        <j.0:scholarType>Residential</j.0:scholarType>
                       </j.0:BTech>
                     </j.0:offersProgrammes>
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1133,8 +1134,8 @@ Electronics &amp; Communication Engineering</j.0:highestQualification>
             </j.0:offersProgrammes>
             <j.0:offersProgrammes>
               <j.0:MTech rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeECE">
-                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
                 <j.0:programmeName>MTech ECE Programme</j.0:programmeName>
+                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
                 <j.0:highestQualification>65% in four-year bachelor's degree in engineering (i.e. B.E., B.Tech., or equivalent) in any one of the following (or equivalent) branches.
 
 Computer Science &amp; Engineering
@@ -1142,67 +1143,66 @@ Computer Engineering
 Information Technology
 Information Systems
 Electronics &amp; Communication Engineering</j.0:highestQualification>
-                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >2</j.0:programmeDuration>
                 <j.0:examDetails>Admissions to the M.Tech. (CSE) programme is on the basis of performance in the GATE examination. GATE scores (valid as of June 1, 2024) in CS - Computer Science and Information Technology will be considered for admission to the M.Tech. (CSE) programme.
 
 There is no fixed cut-off of GATE scores for admissions. In 2023, M.Tech. (CSE) admission offers were made up to GATE score of 480. The GATE score cut-off for 2024 will vary depending upon the applications received.</j.0:examDetails>
+                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >2</j.0:programmeDuration>
                 <j.0:scholarType>Residential</j.0:scholarType>
                 <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >64</j.0:creditRequirements>
-                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                 <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >30</j.0:programmeInTake>
+                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
               </j.0:MTech>
             </j.0:offersProgrammes>
             <j.0:offersProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
             <j.0:offersProgrammes>
               <j.0:IntegratedMTech rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#imetchPorgrammeECE">
-                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >5</j.0:programmeDuration>
-                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
-                <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
-                <j.0:programmeName>Integrated MTech ECE Programme</j.0:programmeName>
-                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >20</j.0:programmeInTake>
                 <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >180</j.0:creditRequirements>
-                <j.0:scholarType>Residential</j.0:scholarType>
                 <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
+                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+                <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >5</j.0:programmeDuration>
+                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >20</j.0:programmeInTake>
+                <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
+                <j.0:programmeName>Integrated MTech ECE Programme</j.0:programmeName>
+                <j.0:scholarType>Residential</j.0:scholarType>
                 <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
               </j.0:IntegratedMTech>
             </j.0:offersProgrammes>
             <j.0:offersProgrammes>
               <j.0:BTech rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeECE">
-                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
-                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
-                >30</j.0:programmeInTake>
-                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-                <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
                 <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >4</j.0:programmeDuration>
+                <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
+                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                 <j.0:programmeName>BTech ECE Programme</j.0:programmeName>
+                <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+                >30</j.0:programmeInTake>
+                <j.0:examDetails>The current year admissions to the B.Tech. and the I.M.Tech. programmes are solely based on the NTA Rank in the JEE Main 2024 exam, which is conducted by the National Testing Agency (NTA)</j.0:examDetails>
                 <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
                 >160</j.0:creditRequirements>
-                <j.0:scholarType>Residential</j.0:scholarType>
                 <j.0:highestQualification>first-class in 10 + 2 (or equivalent) with Mathematics</j.0:highestQualification>
+                <j.0:scholarType>Residential</j.0:scholarType>
               </j.0:BTech>
             </j.0:offersProgrammes>
             <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
           </j.0:ECE>
         </j.0:belongsToDept>
-        <j.0:examDetails>Applicants will have to write written exam, followed by an interview if selected.
-Applicants with good GATE score will be exempted from the written exam, and will appear directly for an interview.
-Shortlisting of applicants will be done based on their academic background and other details submitted by the applicants.</j.0:examDetails>
-        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-        <j.0:scholarType>Residential</j.0:scholarType>
         <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
         >64</j.0:creditRequirements>
+        <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+        <j.0:highestQualification>BTech</j.0:highestQualification>
+        <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+        >3</j.0:programmeDuration>
+        <j.0:scholarType>Residential</j.0:scholarType>
+        <j.0:programmeName>Master of Science by Research</j.0:programmeName>
         <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
         >70</j.0:programmeInTake>
         <rdf:type rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Master_of_Science"/>
-        <j.0:programmeName>Master of Science by Research</j.0:programmeName>
-        <j.0:highestQualification>BTech</j.0:highestQualification>
       </owl:NamedIndividual>
     </j.0:applyForProgramme>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1225,19 +1225,15 @@ Shortlisting of applicants will be done based on their academic background and o
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:OnlineApplication>
   <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#scholarships">
-    <IIITD:tutionFees>Kartikeya Gupta Memorial Scholarship: 1 lakh per year</IIITD:tutionFees>
     <IIITD:mtech>Assistantship for GATE qualified M.Tech (CSE, CSE-Research, ECE &amp; CB) students will be paid through AICTE-Direct benefit transfer (DBT) to the student’s account directly, at the rate of Rs.12,400/- per month as per the approval of MHRD, Govt. of India for a maximum of 24 months from the date of starting of the classes at IIIT Delhi. Institute will provide necessary support to the students to get the assistantship</IIITD:mtech>
-    <IIITD:btech>Criteria	
-Parents are in the Below Poverty Line Category,100 % waiver
-Gross Income of parents in service is up to Rs.6.0 Lakh p.a. (Rs 3.60 Lakh p.a. for those having business income) and last school fee paid is less than Rs.0.45 Lakh p.a., 50% waiver
-Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (Rs.4.80 Lakh  p.a.  for  those  having  business  income)  and  last school fee paid is less than Rs.0.60 Lakh p.a.,25% waiver</IIITD:btech>
     <IIITD:providedFor>
       <IIITD:PhD rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#phDProgram">
-        <IIITD:programIntake>Not specified</IIITD:programIntake>
         <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
         >300</IIITD:applicationFees>
-        <IIITD:highestQualification>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude can apply. GATE score is not mandatory for some departments.</IIITD:highestQualification>
-        <IIITD:programName>PhD</IIITD:programName>
+        <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
+        <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+        >32</IIITD:creditRequirements>
+        <IIITD:programIntake>Not specified</IIITD:programIntake>
         <IIITD:hasDept>
           <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept">
             <rdf:type rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE"/>
@@ -1264,17 +1260,12 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                 </IIITD:hasSpecialization>
                 <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                 >1800000</IIITD:tutionFees>
-                <IIITD:scholarType>Residential/ DayScholar</IIITD:scholarType>
-                <IIITD:programName>BtechProgram</IIITD:programName>
-                <IIITD:programDuration>4 years</IIITD:programDuration>
                 <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
                 <IIITD:hasSpecialization>
                   <IIITD:CSE-DataEngineering rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#DE_Spec">
                     <IIITD:specializationType>Data Engineering Specialization</IIITD:specializationType>
                     <IIITD:specializationFor>
                       <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#mtechProgram">
-                        <IIITD:AcceptanceDate>May 13th, 2024</IIITD:AcceptanceDate>
-                        <IIITD:highestQualification>BTech./BE or MCA/MSc in CS/IT/ECE(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:highestQualification>
                         <IIITD:hasSpecialization>
                           <IIITD:CSE-AI rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AI_spec">
                             <IIITD:specializationType>AI ML</IIITD:specializationType>
@@ -1285,12 +1276,14 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                             <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                           </IIITD:CSE-AI>
                         </IIITD:hasSpecialization>
-                        <IIITD:programIntake rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                        >260</IIITD:programIntake>
-                        <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceML_Spec"/>
                         <IIITD:applicationDeadline>June 14th, 2024</IIITD:applicationDeadline>
+                        <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceML_Spec"/>
+                        <IIITD:AcceptanceDate>May 13th, 2024</IIITD:AcceptanceDate>
                         <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept"/>
-                        <IIITD:scholarType>Residential / DayScholar</IIITD:scholarType>
+                        <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
+                        <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                        >500</IIITD:applicationFees>
+                        <IIITD:programDuration>2 years</IIITD:programDuration>
                         <IIITD:hasSpecialization>
                           <IIITD:ECE-VLSI rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceVLSI_spec">
                             <IIITD:specializationType>Electronics and Communication and VLSI</IIITD:specializationType>
@@ -1298,19 +1291,19 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                             <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                           </IIITD:ECE-VLSI>
                         </IIITD:hasSpecialization>
-                        <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
                         <rdf:type rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Mtech"/>
-                        <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                        >500</IIITD:applicationFees>
-                        <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
-                        <IIITD:programDuration>2 years</IIITD:programDuration>
-                        <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                        >400000</IIITD:tutionFees>
-                        <IIITD:examDetails>Both GATE and Non-GATE applicants with B. Tech./BE or MCA/MSc in CS/IT(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:examDetails>
                         <IIITD:creditRequirements rdf:datatype=
                         "http://www.w3.org/2001/XMLSchema#decimal"
                         >48</IIITD:creditRequirements>
+                        <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                        >400000</IIITD:tutionFees>
                         <IIITD:programName>Mtech Program</IIITD:programName>
+                        <IIITD:highestQualification>BTech./BE or MCA/MSc in CS/IT/ECE(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:highestQualification>
+                        <IIITD:examDetails>Both GATE and Non-GATE applicants with B. Tech./BE or MCA/MSc in CS/IT(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:examDetails>
+                        <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
+                        <IIITD:scholarType>Residential / DayScholar</IIITD:scholarType>
+                        <IIITD:programIntake rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                        >260</IIITD:programIntake>
                       </owl:NamedIndividual>
                     </IIITD:specializationFor>
                     <IIITD:specializationFor rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#btechProgram"/>
@@ -1318,8 +1311,18 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                   </IIITD:CSE-DataEngineering>
                 </IIITD:hasSpecialization>
-                <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AI_spec"/>
+                <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
+                <IIITD:highestQualification>Candidates need to be Class 12 pass with minimum 70% aggregate in five subjects including Physics, Maths and Chemistry and 70% in Mathematics in Class 12 from a recognised board to become eligible for the BTech program.</IIITD:highestQualification>
+                <IIITD:examDetails>60% marks in aggregate for five subjects (including Physics, Chemistry and Maths) and 70% in Maths in class XII from CBSE Boad or equivalent
+JEE Mains (of 2023) NTA Score</IIITD:examDetails>
+                <IIITD:AcceptanceDate>2nd April</IIITD:AcceptanceDate>
+                <IIITD:programDuration>4 years</IIITD:programDuration>
                 <IIITD:applicationDeadline>May 27th, 2024</IIITD:applicationDeadline>
+                <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >300</IIITD:applicationFees>
+                <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AI_spec"/>
+                <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >152</IIITD:creditRequirements>
                 <IIITD:hasSpecialization>
                   <IIITD:CSE-InformationSecurity rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#InfoSec_Spec">
                     <IIITD:specializationType>Information Secuirty</IIITD:specializationType>
@@ -1337,7 +1340,6 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                   </IIITD:Human_centered_design>
                 </IIITD:hasDept>
-                <IIITD:highestQualification>Candidates need to be Class 12 pass with minimum 70% aggregate in five subjects including Physics, Maths and Chemistry and 70% in Mathematics in Class 12 from a recognised board to become eligible for the BTech program.</IIITD:highestQualification>
                 <IIITD:hasDept>
                   <IIITD:SocialSciences_Humanities rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#humanitiesDept">
                     <IIITD:deptName>Social Sciences and Humanities</IIITD:deptName>
@@ -1346,9 +1348,10 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                   </IIITD:SocialSciences_Humanities>
                 </IIITD:hasDept>
-                <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >300</IIITD:applicationFees>
                 <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept"/>
+                <IIITD:programIntake rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >490</IIITD:programIntake>
+                <IIITD:scholarType>Residential/ DayScholar</IIITD:scholarType>
                 <IIITD:hasSpecialization>
                   <IIITD:ECE-ComputationalBiology rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceBio_spec">
                     <IIITD:specializationType>Electronics and Communication</IIITD:specializationType>
@@ -1358,10 +1361,7 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                   </IIITD:ECE-ComputationalBiology>
                 </IIITD:hasSpecialization>
-                <IIITD:programIntake rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >490</IIITD:programIntake>
-                <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >152</IIITD:creditRequirements>
+                <IIITD:programName>BtechProgram</IIITD:programName>
                 <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceVLSI_spec"/>
                 <IIITD:hasSpecialization>
                   <IIITD:CSE-Research rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSEresearch_spec">
@@ -1378,7 +1378,6 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                   </IIITD:Computational_Biology>
                 </IIITD:hasDept>
-                <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
                 <IIITD:hasSpecialization>
                   <IIITD:ECE-Cyber rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceCyber_spec">
                     <IIITD:specializationType>Electronics and Communication</IIITD:specializationType>
@@ -1389,61 +1388,62 @@ Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (
                   </IIITD:ECE-Cyber>
                 </IIITD:hasSpecialization>
                 <rdf:type rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Btech"/>
-                <IIITD:examDetails>60% marks in aggregate for five subjects (including Physics, Chemistry and Maths) and 70% in Maths in class XII from CBSE Boad or equivalent
-JEE Mains (of 2023) NTA Score</IIITD:examDetails>
-                <IIITD:AcceptanceDate>2nd April</IIITD:AcceptanceDate>
               </owl:NamedIndividual>
             </IIITD:offersPrograms>
+            <IIITD:specializationType>CSE</IIITD:specializationType>
+            <IIITD:specializationType>DataEngineering</IIITD:specializationType>
             <IIITD:offersPrograms>
               <IIITD:PG_Diploma rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#pgdProgram">
-                <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >30</IIITD:creditRequirements>
-                <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >247800</IIITD:tutionFees>
-                <IIITD:highestQualification>B. Tech/ B.E in any discipline. » B.Sc/BCA in CS/Mathematics/Statistics/IT/Electronics or related streams.</IIITD:highestQualification>
-                <IIITD:examDetails>Students who have completed Graduation/Post graduation in Computer Science, Mathematics, Statistics and intend to pursue a career in Data Sciences and AI</IIITD:examDetails>
-                <IIITD:applicationDeadline>tbd</IIITD:applicationDeadline>
-                <IIITD:programDuration>1 year</IIITD:programDuration>
-                <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept"/>
-                <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
                 <IIITD:AcceptanceDate>tbd</IIITD:AcceptanceDate>
-                <IIITD:programName>PG DIploma</IIITD:programName>
-                <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AI_spec"/>
-                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                 <IIITD:applicationFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                 >500</IIITD:applicationFees>
+                <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >30</IIITD:creditRequirements>
                 <IIITD:scholarType>Residential / DayScholar</IIITD:scholarType>
+                <IIITD:applicationDeadline>tbd</IIITD:applicationDeadline>
+                <IIITD:examDetails>Students who have completed Graduation/Post graduation in Computer Science, Mathematics, Statistics and intend to pursue a career in Data Sciences and AI</IIITD:examDetails>
                 <IIITD:programIntake>NA</IIITD:programIntake>
+                <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >247800</IIITD:tutionFees>
+                <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept"/>
+                <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
                 <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
+                <IIITD:programDuration>1 year</IIITD:programDuration>
+                <IIITD:hasSpecialization rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#AI_spec"/>
+                <IIITD:highestQualification>B. Tech/ B.E in any discipline. » B.Sc/BCA in CS/Mathematics/Statistics/IT/Electronics or related streams.</IIITD:highestQualification>
+                <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+                <IIITD:programName>PG DIploma</IIITD:programName>
               </IIITD:PG_Diploma>
             </IIITD:offersPrograms>
             <IIITD:specializationType>CSAI</IIITD:specializationType>
             <IIITD:offersPrograms rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#mtechProgram"/>
             <IIITD:deptName>Computer Science and Engineering</IIITD:deptName>
-            <IIITD:specializationType>CSE</IIITD:specializationType>
-            <IIITD:specializationType>DataEngineering</IIITD:specializationType>
           </owl:NamedIndividual>
         </IIITD:hasDept>
-        <IIITD:scholarType>Residential / DayScholar</IIITD:scholarType>
-        <IIITD:applicationDeadline>May 25th, 2024</IIITD:applicationDeadline>
+        <IIITD:highestQualification>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude can apply. GATE score is not mandatory for some departments.</IIITD:highestQualification>
+        <IIITD:examDetails>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude are strongly encouraged to apply</IIITD:examDetails>
         <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
-        <IIITD:applicationURL>https://www.iiitd.ac.in/admission</IIITD:applicationURL>
-        <IIITD:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-        >32</IIITD:creditRequirements>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <IIITD:AcceptanceDate>April 8th, 2024</IIITD:AcceptanceDate>
+        <IIITD:programName>PhD</IIITD:programName>
+        <IIITD:applicationDeadline>May 25th, 2024</IIITD:applicationDeadline>
+        <IIITD:scholarType>Residential / DayScholar</IIITD:scholarType>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <IIITD:programDuration>4 years</IIITD:programDuration>
         <IIITD:tutionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
         >500000</IIITD:tutionFees>
-        <IIITD:examDetails>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude are strongly encouraged to apply</IIITD:examDetails>
       </IIITD:PhD>
     </IIITD:providedFor>
     <IIITD:providedFor rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#btechProgram"/>
     <IIITD:providedFor rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#mtechProgram"/>
     <IIITD:phd>Financial assistantship is available for some Ph.D. students in the form of Teaching Assistantship or Research Assistantship.</IIITD:phd>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Scholarships"/>
+    <IIITD:tutionFees>Kartikeya Gupta Memorial Scholarship: 1 lakh per year</IIITD:tutionFees>
+    <IIITD:btech>Criteria	
+Parents are in the Below Poverty Line Category,100 % waiver
+Gross Income of parents in service is up to Rs.6.0 Lakh p.a. (Rs 3.60 Lakh p.a. for those having business income) and last school fee paid is less than Rs.0.45 Lakh p.a., 50% waiver
+Gross Income of parents in service is between Rs.6.0 Lakh and Rs.8.0 lakh p.a. (Rs.4.80 Lakh  p.a.  for  those  having  business  income)  and  last school fee paid is less than Rs.0.60 Lakh p.a.,25% waiver</IIITD:btech>
     <IIITD:btech>Fast Retailing Education Sponsorship Program , complete academic Financial Education Sponsorship (Academic Fee + Dormitory Fee) to the
 first year students of B.Tech program</IIITD:btech>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Scholarships"/>
     <IIITD:providedFor rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#pgdProgram"/>
   </owl:NamedIndividual>
   <j.0:CourseFees rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#courseFeesPGDiploma">
@@ -1452,18 +1452,18 @@ first year students of B.Tech program</IIITD:btech>
     <j.0:providedForProgram>
       <j.0:Post_Graduate_Diploma rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme">
         <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-        <j.0:programmeName>Post Graduate Diploma</j.0:programmeName>
-        <j.0:examDetails>Candidates with a valid score in CAT 2023, CEED 2024, CUCET 2024 or CUET (PG) 2024 may be exempted from appearing for the written test as part of the selection process.</j.0:examDetails>
         <j.0:creditRequirements rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
         >64</j.0:creditRequirements>
+        <j.0:examDetails>Candidates with a valid score in CAT 2023, CEED 2024, CUCET 2024 or CUET (PG) 2024 may be exempted from appearing for the written test as part of the selection process.</j.0:examDetails>
+        <j.0:programmeName>Post Graduate Diploma</j.0:programmeName>
         <j.0:belongsToDept rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#eceDept"/>
         <j.0:programmeDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
         >1</j.0:programmeDuration>
-        <j.0:highestQualification>An under-graduate degree (of at least 3-year duration) in any discipline (including arts, science, commerce, design, management, law, engineering etc.) with a first division/class from a recognised University. Those expecting to graduate by 1st August 2024 may also apply.</j.0:highestQualification>
-        <j.0:scholarType>Non Residential</j.0:scholarType>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <j.0:programmeInTake rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
         >150</j.0:programmeInTake>
+        <j.0:highestQualification>An under-graduate degree (of at least 3-year duration) in any discipline (including arts, science, commerce, design, management, law, engineering etc.) with a first division/class from a recognised University. Those expecting to graduate by 1st August 2024 may also apply.</j.0:highestQualification>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <j.0:scholarType>Non Residential</j.0:scholarType>
       </j.0:Post_Graduate_Diploma>
     </j.0:providedForProgram>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1476,16 +1476,6 @@ first year students of B.Tech program</IIITD:btech>
     <j.0:requiredForProgrammes rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#msResearchProgramme"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:ImportantDates>
-  <owl:AllDisjointClasses>
-    <owl:members rdf:parseType="Collection">
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Computational_Biology"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Human_centered_design"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Mathematics"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#SocialSciences_Humanities"/>
-    </owl:members>
-  </owl:AllDisjointClasses>
   <admissions:Discipline rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Cognitive_Science">
     <admissions:disciplineName>Cognitive Science</admissions:disciplineName>
     <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
@@ -1535,135 +1525,137 @@ first year students of B.Tech program</IIITD:btech>
     <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#MS_by_Research"/>
     <admissions:disciplineIn>
       <admissions:Programmes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree">
+        <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+        >380000</admissions:couseFees>
+        <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
+        >5</admissions:duration>
         <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
         >140</admissions:courseCredit>
         <admissions:programmeName>Dual Degree</admissions:programmeName>
-        <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
-        >5</admissions:duration>
         <admissions:admittedBy>
           <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Olympiad">
-            <admissions:examName>Olympiad</admissions:examName>
+            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-04-30T23:59:59</admissions:formClosingDate>
+            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-02-13T00:00:00</admissions:formOpenDate>
             <admissions:admitsIn>
               <admissions:Programmes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech">
+                <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >116</admissions:courseCredit>
                 <admissions:admittedBy>
                   <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Direct_Admission_for_Students_Abroad_(DASA)">
-                    <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >2</admissions:forCLD>
-                    <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >6000</admissions:admissionFees>
-                    <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >1165693</admissions:couseFees>
-                    <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
+                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >25</admissions:forCSE>
                     <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >10</admissions:forECE>
-                    <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >2</admissions:forCND>
+                    <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+                    >2024-03-23T00:00:00</admissions:formOpenDate>
+                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                     <admissions:formClosingDate rdf:datatype=
                     "http://www.w3.org/2001/XMLSchema#dateTime"
                     >2024-05-22T04:59:59</admissions:formClosingDate>
-                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+                    <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >6000</admissions:admissionFees>
+                    <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >2</admissions:forCLD>
                     <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >2</admissions:forCHD>
+                    <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >2</admissions:forCND>
                     <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
-                    <admissions:examName>Direct Admission for Students Abroad (DASA)</admissions:examName>
-                    <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
-                    <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-                    >2024-03-23T00:00:00</admissions:formOpenDate>
                     <admissions:eligibilty>Completed XI and XII or equivalent with Maths, Physics and Chemistry, outside India, by June 2024, or
 Hold a foreign passport, and completed XI and XII or equivalent, with Maths, Physics and Chemistry, anywhere, by June 2024
 SAT Test scores are mandatory for application; the essay part of SAT is not required. The applicant should have a minimum aggregate score of 1070 (out of a maximum of 1600) in SAT. The test scores should be reported directly to IIITH by the college board and the scores should reach IIITH on or before 31st May 2024. Applicant should have written the SAT test not earlier than May 2022.</admissions:eligibilty>
-                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >25</admissions:forCSE>
+                    <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
+                    <admissions:examName>Direct Admission for Students Abroad (DASA)</admissions:examName>
+                    <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
+                    <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >1165693</admissions:couseFees>
                   </admissions:Modes>
                 </admissions:admittedBy>
                 <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-                <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >400000</admissions:couseFees>
+                <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
+                >4</admissions:duration>
+                <admissions:programmeName>BTech</admissions:programmeName>
                 <admissions:admittedBy>
                   <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Joint_Entrance_Examination_(JEE_Mains)">
-                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >0</admissions:forCHD>
-                    <admissions:eligibilty>Applicants must have appeared for JEE (Main) in 2024. The total percentile in this exam is mandatory for application to this mode of admission.
-For candidates who attempt JEE Main exam more than once in 2024 (as there are 2 sessions), the best percentile of the attempts as reported by NTA will be considered. Ties among applicants in the total percentile are resolved by considering first the Maths, then the Physics and then the Chemistry percentiles from the corresponding examination before ranking all applicants.
-Any ties at the subjects level among applicants will be handled by assigning the same rank to the applicants who will then be treated on par. Class XII marks have no bearing on the ranking and seat allotment.</admissions:eligibilty>
-                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >100</admissions:forCSE>
+                    <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
+                    >2000</admissions:admissionFees>
                     <admissions:formClosingDate rdf:datatype=
                     "http://www.w3.org/2001/XMLSchema#dateTime"
                     >2024-05-28T23:59:59</admissions:formClosingDate>
                     <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >0</admissions:forCND>
-                    <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
-                    <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >70</admissions:forECE>
+                    <admissions:examName>Joint Entrance Examination (JEE)</admissions:examName>
                     <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >0</admissions:forCLD>
-                    <admissions:examName>Joint Entrance Examination (JEE)</admissions:examName>
-                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-                    <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
-                    >2000</admissions:admissionFees>
+                    <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >70</admissions:forECE>
+                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >0</admissions:forCHD>
+                    <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
+                    <admissions:eligibilty>Applicants must have appeared for JEE (Main) in 2024. The total percentile in this exam is mandatory for application to this mode of admission.
+For candidates who attempt JEE Main exam more than once in 2024 (as there are 2 sessions), the best percentile of the attempts as reported by NTA will be considered. Ties among applicants in the total percentile are resolved by considering first the Maths, then the Physics and then the Chemistry percentiles from the corresponding examination before ranking all applicants.
+Any ties at the subjects level among applicants will be handled by assigning the same rank to the applicants who will then be treated on par. Class XII marks have no bearing on the ranking and seat allotment.</admissions:eligibilty>
+                    <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >100</admissions:forCSE>
                     <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
                     >2024-04-05T00:00:00</admissions:formOpenDate>
+                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                     <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
                   </admissions:Modes>
                 </admissions:admittedBy>
-                <admissions:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
-                >4</admissions:duration>
-                <admissions:programmeName>BTech</admissions:programmeName>
                 <admissions:admittedBy>
                   <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Special_Channel_of_Admission_(SPEC)">
-                    <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-                    >2024-02-06T00:00:00</admissions:formOpenDate>
                     <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
                     >2024-05-24T00:00:00</admissions:interviewDate>
-                    <admissions:examName>Special Channel of Admission (SPEC)</admissions:examName>
+                    <admissions:admissionLink>https://ugadmissions.iiit.ac.in/spec2024/</admissions:admissionLink>
+                    <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >0</admissions:forCND>
+                    <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >0</admissions:forCLD>
                     <admissions:eligibilty>You are eligible if you have passed 12th class or equivalent this year by July 2024 with Maths, Physics and Chemistry and belong to one of the following categories:
 a) You are currently enrolled in 4th Semester of an integrated, six-year, 12th + B.Tech programme (after the 10th class).
 b) Studied at a Jawahar Navodaya Vidyalaya (JNV)  from 6th to 12th class.
 c) Qualified for the UDAAN scheme of CBSE for girls.
 Note: Candidates applying through UGEE mode are not eligible to apply through the SPEC mode.</admissions:eligibilty>
+                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                    >0</admissions:forCHD>
                     <admissions:formClosingDate rdf:datatype=
                     "http://www.w3.org/2001/XMLSchema#dateTime"
                     >2024-04-07T23:59:59</admissions:formClosingDate>
-                    <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >0</admissions:forCHD>
-                    <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
                     <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >600</admissions:admissionFees>
-                    <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-                    >2024-05-04T09:00:00</admissions:examDate>
-                    <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >0</admissions:forCND>
-                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
                     <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >15</admissions:forCSE>
-                    <admissions:admissionLink>https://ugadmissions.iiit.ac.in/spec2024/</admissions:admissionLink>
-                    <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                    >0</admissions:forCLD>
+                    <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
+                    <admissions:examName>Special Channel of Admission (SPEC)</admissions:examName>
+                    <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+                    >2024-02-06T00:00:00</admissions:formOpenDate>
+                    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+                    <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+                    >2024-05-04T09:00:00</admissions:examDate>
                     <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
                     >15</admissions:forECE>
                   </admissions:Modes>
                 </admissions:admittedBy>
-                <admissions:courseCredit rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-                >116</admissions:courseCredit>
                 <admissions:admittedBy rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Olympiad"/>
+                <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+                >400000</admissions:couseFees>
               </admissions:Programmes>
             </admissions:admitsIn>
+            <admissions:examName>Olympiad</admissions:examName>
+            <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
             <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >470000</admissions:couseFees>
-            <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
+            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >2000</admissions:admissionFees>
             <admissions:eligibilty>You are eligible if you passed 12th class or equivalent this year, by July 2024, with Maths, Physics and Chemistry, and belong to any of the following categories:
 
     Selected for training to represent India at certified International Olympiads in Informatics, Linguistics, Mathematics or Science (Astronomy, Biology, Chemistry and Physics) during the last 4 years. The qualifying Olympiads for each programme have been listed in the table below. Other Olympiads (including the Junior Science Olympiad) will not be considered.
     Selected for the Indian team at the certified International Olympiads during the last 4 years. The qualifying Olympiads for each programme have been listed in the table below. In this category, applicants are eligible for the 4-year undergraduate program (in addition to the 5-year dual-degree program) once they are selected through the interviews.
     Received a gold or silver medal at the Indian National Olympiad in Informatics (INOI) during the last 4 years. In this category, applicants are eligible for only the CSD programme.</admissions:eligibilty>
-            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-04-30T23:59:59</admissions:formClosingDate>
-            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-02-13T00:00:00</admissions:formOpenDate>
-            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >2000</admissions:admissionFees>
-            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
             <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
             >2024-06-11T09:00:00</admissions:interviewDate>
             <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
@@ -1672,18 +1664,33 @@ Note: Candidates applying through UGEE mode are not eligible to apply through th
         <admissions:admittedBy rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Direct_Admission_for_Students_Abroad_(DASA)"/>
         <admissions:admittedBy>
           <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Lateral_Entry_Entrance_Exam_(LEEE)">
+            <admissions:admissionLink>https://ugadmissions.iiit.ac.in/leee2024/</admissions:admissionLink>
+            <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >470000</admissions:couseFees>
+            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-05-04T09:00:00</admissions:examDate>
+            <admissions:examName>Lateral Entry Entrance Exam (LEEE)</admissions:examName>
             <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
             >2024-02-19T00:00:00</admissions:formOpenDate>
+            <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >20</admissions:forCSE>
+            <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >0</admissions:forCLD>
+            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-04-05T23:59:59</admissions:formClosingDate>
+            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-05-25T09:00:00</admissions:interviewDate>
+            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >10</admissions:forECE>
+            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
             <admissions:eligibilty>The eligibility criteria for ECD and CSD programmes are as below.
 
     ECD : Applicants completing their 4 Semesters of B.E. / B.Tech. in ECE / ETE / EIE / EEE / IoT / Instrumentation and Control Engineering / Electronics and Computer Engineering by July 2024
     CSD : Applicants completing their 4 Semesters of B.E. / B.Tech. in CSE / IT/ AI &amp; ML / Data Science / Software Engineering by July 2024
 
 Applicants with a keen interest in a research programme and/or an aggregate of 80% marks (or 8/10 cumulative grade point average) are strongly encouraged to apply.</admissions:eligibilty>
-            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >0</admissions:forCHD>
-            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-05-04T09:00:00</admissions:examDate>
+            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >2500</admissions:admissionFees>
             <admissions:examDetails>Applicants in this mode need to appear for a computer-based lateral entry entrance examination (LEEE) conducted by IIIT Hyderabad, consisting of:
 
     Aptitude Test – 60 Minutes
@@ -1691,87 +1698,70 @@ Applicants with a keen interest in a research programme and/or an aggregate of 8
 
 There will be negative marking of 25% for wrong answers in both the papers.
 Applicants for CSD programme must appear for the Computer Science and Engineering exam while applicants for ECD programme must appear for Electronics and Communication Engineering exam.</admissions:examDetails>
-            <admissions:examName>Lateral Entry Entrance Exam (LEEE)</admissions:examName>
-            <admissions:admissionLink>https://ugadmissions.iiit.ac.in/leee2024/</admissions:admissionLink>
-            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-05-25T09:00:00</admissions:interviewDate>
+            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >0</admissions:forCHD>
+            <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
             <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >0</admissions:forCND>
-            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-04-05T23:59:59</admissions:formClosingDate>
-            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >2500</admissions:admissionFees>
-            <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-            <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >20</admissions:forCSE>
-            <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
-            <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >0</admissions:forCLD>
-            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >10</admissions:forECE>
-            <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >470000</admissions:couseFees>
           </admissions:Modes>
         </admissions:admittedBy>
-        <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-        >380000</admissions:couseFees>
         <admissions:admittedBy>
           <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Boards">
+            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-04-12T00:00:00</admissions:formOpenDate>
+            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >2000</admissions:admissionFees>
             <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
             >2024-06-06T23:59:59</admissions:formClosingDate>
-            <admissions:examName>Boards</admissions:examName>
-            <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >470000</admissions:couseFees>
+            <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
             <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >10</admissions:forCND>
             <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
-            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >5</admissions:forCHD>
-            <admissions:admissionLink>https://admportal.iiit.ac.in/admissions.php</admissions:admissionLink>
+            <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Modes"/>
+            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-06-19T09:00:00</admissions:interviewDate>
             <admissions:eligibilty>You are eligible if you have passed 12th class or equivalent with 90% or more in Mathematics in any central or state board, by the application closing deadline in June 2024, and belong to one of the following categories:
 
     Scored 90% or more as aggregate in Maths, Physics and Chemistry. In this category, applicants are eligible for only the CND programme.
     Scored 85% or more as aggregate in Maths and any one subject among the following: History, Political Science, Geography, Economics, English Elective, Sociology. For e.g. if you have studied Maths and Sociology and scored 85% as aggregate in them. In this category, applicants are eligible for only the CHD programme.</admissions:eligibilty>
-            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-06-19T09:00:00</admissions:interviewDate>
-            <rdf:type rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Modes"/>
-            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >2000</admissions:admissionFees>
-            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-04-12T00:00:00</admissions:formOpenDate>
+            <admissions:examName>Boards</admissions:examName>
+            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >5</admissions:forCHD>
+            <admissions:couseFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >470000</admissions:couseFees>
           </owl:NamedIndividual>
         </admissions:admittedBy>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <admissions:admittedBy>
           <admissions:Modes rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Undergraduate_Entrance_Examination_(UGEE)">
-            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-02-06T00:00:00</admissions:formOpenDate>
+            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >2500</admissions:admissionFees>
+            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-04-01T23:59:59</admissions:formClosingDate>
+            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >25</admissions:forECE>
+            <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >15</admissions:forCLD>
+            <admissions:examName>Undergraduate Entrance Examination (UGEE)</admissions:examName>
+            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >15</admissions:forCHD>
+            <admissions:eligibilty>Passed 12th class or equivalent with Maths, Physics and Chemistry by June 2024.</admissions:eligibilty>
             <admissions:forCSE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
             >35</admissions:forCSE>
+            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-05-04T09:00:00</admissions:examDate>
+            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-06-11T09:00:00</admissions:interviewDate>
+            <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+            >15</admissions:forCND>
             <admissions:examDetails>Applicants in this mode need to appear for a computer-based undergraduate entrance examination (UGEE) conducted by IIIT Hyderabad. This exam will be for three hours and has two sections:
 a) SUPR – Subject Proficiency test for 60 minutes.
 b) REAP – Research Aptitude test for 120 minutes.
 Shortlisting: Applicants will be filtered based on the SUPR score, and then ranked on REAP score in order to shortlist for the interview. There will be negative marking of 25% in both the sections.</admissions:examDetails>
-            <admissions:examDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-05-04T09:00:00</admissions:examDate>
-            <admissions:admissionFees rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >2500</admissions:admissionFees>
-            <admissions:forCND rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >15</admissions:forCND>
-            <admissions:examName>Undergraduate Entrance Examination (UGEE)</admissions:examName>
-            <admissions:forECE rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >25</admissions:forECE>
-            <admissions:forCHD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >15</admissions:forCHD>
-            <admissions:forCLD rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-            >15</admissions:forCLD>
-            <admissions:eligibilty>Passed 12th class or equivalent with Maths, Physics and Chemistry by June 2024.</admissions:eligibilty>
-            <admissions:formClosingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-04-01T23:59:59</admissions:formClosingDate>
             <admissions:admitsIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
             <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-            <admissions:interviewDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
-            >2024-06-11T09:00:00</admissions:interviewDate>
+            <admissions:formOpenDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
+            >2024-02-06T00:00:00</admissions:formOpenDate>
           </admissions:Modes>
         </admissions:admittedBy>
       </admissions:Programmes>
@@ -1808,13 +1798,6 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     <j.0:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#mtechProgrammeCSE"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:CourseFees>
-  <owl:AllDisjointClasses>
-    <owl:members rdf:parseType="Collection">
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE"/>
-    </owl:members>
-  </owl:AllDisjointClasses>
   <admissions:Admissions rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Undergraduate">
     <admissions:offers rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Dual_Degree"/>
     <admissions:offers rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BTech"/>
@@ -1831,49 +1814,6 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     <j.0:applyForProgramme rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#postGradProgramme"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:OnlineApplication>
-  <swrl:Imp>
-    <swrl:head>
-      <swrl:AtomList>
-        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-        <rdf:first>
-          <swrl:DatavaluedPropertyAtom>
-            <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
-            >150</swrl:argument2>
-            <swrl:argument1>
-              <swrl:Variable rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
-            </swrl:argument1>
-            <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInTake"/>
-          </swrl:DatavaluedPropertyAtom>
-        </rdf:first>
-      </swrl:AtomList>
-    </swrl:head>
-    <swrl:body>
-      <swrl:AtomList>
-        <rdf:rest>
-          <swrl:AtomList>
-            <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-            <rdf:first>
-              <swrl:IndividualPropertyAtom>
-                <swrl:argument2 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
-                <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
-                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#belongsToDept"/>
-              </swrl:IndividualPropertyAtom>
-            </rdf:first>
-          </swrl:AtomList>
-        </rdf:rest>
-        <rdf:first>
-          <swrl:ClassAtom>
-            <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
-            <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
-          </swrl:ClassAtom>
-        </rdf:first>
-      </swrl:AtomList>
-    </swrl:body>
-    <rdfs:label>S1</rdfs:label>
-    <rdfs:comment></rdfs:comment>
-    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
-    >true</swrla:isRuleEnabled>
-  </swrl:Imp>
   <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#onlineAppPHD">
     <j.0:applicationURL>academia.com</j.0:applicationURL>
     <j.0:applicationOpening rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime"
@@ -1959,6 +1899,49 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </IIITD:onlineApplications>
   <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+  <swrl:Imp>
+    <swrl:head>
+      <swrl:AtomList>
+        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+        <rdf:first>
+          <swrl:DatavaluedPropertyAtom>
+            <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer"
+            >150</swrl:argument2>
+            <swrl:argument1>
+              <swrl:Variable rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+            </swrl:argument1>
+            <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#programmeInTake"/>
+          </swrl:DatavaluedPropertyAtom>
+        </rdf:first>
+      </swrl:AtomList>
+    </swrl:head>
+    <swrl:body>
+      <swrl:AtomList>
+        <rdf:rest>
+          <swrl:AtomList>
+            <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            <rdf:first>
+              <swrl:IndividualPropertyAtom>
+                <swrl:argument2 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#cseDept"/>
+                <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#belongsToDept"/>
+              </swrl:IndividualPropertyAtom>
+            </rdf:first>
+          </swrl:AtomList>
+        </rdf:rest>
+        <rdf:first>
+          <swrl:ClassAtom>
+            <swrl:argument1 rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions/mtech"/>
+            <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#MTech"/>
+          </swrl:ClassAtom>
+        </rdf:first>
+      </swrl:AtomList>
+    </swrl:body>
+    <rdfs:label>S1</rdfs:label>
+    <rdfs:comment></rdfs:comment>
+    <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</swrla:isRuleEnabled>
+  </swrl:Imp>
   <admissions:Discipline rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#BioInformatics">
     <admissions:disciplineName>BioInformatics</admissions:disciplineName>
     <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
@@ -1989,15 +1972,19 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
   </admissions:Discipline>
   <owl:AllDisjointClasses>
     <owl:members rdf:parseType="Collection">
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-AI"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-DataEngineering"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-InformationSecurity"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-MobileComputing"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-Research"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-ComputationalBiology"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-Cyber"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-ML"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-VLSI"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Computational_Biology"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Human_centered_design"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#Mathematics"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#SocialSciences_Humanities"/>
+    </owl:members>
+  </owl:AllDisjointClasses>
+  <owl:AllDisjointClasses>
+    <owl:members rdf:parseType="Collection">
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#CSE"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#Digital_Society"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#ECE"/>
     </owl:members>
   </owl:AllDisjointClasses>
   <admissions:Discipline rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Civil_Engineering">
@@ -2049,6 +2036,29 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     </j.0:belongsToDept>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:DT>
+  <owl:AllDisjointClasses>
+    <owl:members rdf:parseType="Collection">
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI"/>
+    </owl:members>
+  </owl:AllDisjointClasses>
+  <owl:AllDisjointClasses>
+    <owl:members rdf:parseType="Collection">
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-AI"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-DataEngineering"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-InformationSecurity"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-MobileComputing"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#CSE-Research"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-ComputationalBiology"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-Cyber"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-ML"/>
+      <owl:Class rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#ECE-VLSI"/>
+    </owl:members>
+  </owl:AllDisjointClasses>
   <admissions:Discipline rdf:about="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Computational_Linguistics">
     <admissions:disciplineName>Computataional Linguistics</admissions:disciplineName>
     <admissions:disciplineIn rdf:resource="http://www.semanticweb.org/asmita/ontologies/2024/admissions.owl#Ph.D"/>
@@ -2061,16 +2071,6 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     <j.0:providedForProgram rdf:resource="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#btechProgrammeCSE"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:CourseFees>
-  <owl:AllDisjointClasses>
-    <owl:members rdf:parseType="Collection">
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#AIML"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#DT"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#NC"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#SSY"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#TCS"/>
-      <owl:Class rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#VLSI"/>
-    </owl:members>
-  </owl:AllDisjointClasses>
   <IIITD:Placements rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#placements">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </IIITD:Placements>
@@ -2081,7 +2081,6 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
   </j.0:CourseFees>
   <IIITD:Admissions rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#admissionsIIITD">
-    <IIITD:address>Okhla Industrial Estate, Phase III, near Govind Puri Metro Station, New Delhi, Delhi 110020</IIITD:address>
     <IIITD:contactInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
     >01171985300</IIITD:contactInfo>
     <IIITD:requiresSelectionProcedure>
@@ -2094,9 +2093,9 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
       </IIITD:AdmissionProcedure>
     </IIITD:requiresSelectionProcedure>
+    <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#computationalBiologyDept"/>
     <IIITD:programIntake rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
     >2900</IIITD:programIntake>
-    <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#computationalBiologyDept"/>
     <IIITD:hasPersonalInfo>
       <IIITD:PersonalInfo rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#personalInfo">
         <IIITD:phone rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
@@ -2126,10 +2125,12 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
       </IIITD:FeeStructure>
     </IIITD:hasFeeStructure>
-    <IIITD:instituteName>iiitd</IIITD:instituteName>
     <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#humanitiesDept"/>
+    <IIITD:address>Okhla Industrial Estate, Phase III, near Govind Puri Metro Station, New Delhi, Delhi 110020</IIITD:address>
     <IIITD:batch rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
     >2024</IIITD:batch>
+    <IIITD:phone rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
+    >01171985300</IIITD:phone>
     <IIITD:isEligibile>
       <IIITD:EligibilityCriteria rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eligibilty">
         <IIITD:hq_phd>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude can apply. GATE score is not mandatory for some departments.</IIITD:hq_phd>
@@ -2140,6 +2141,8 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
       </IIITD:EligibilityCriteria>
     </IIITD:isEligibile>
+    <IIITD:emailInfo>info@iiitd.ac.in</IIITD:emailInfo>
+    <IIITD:instituteName>iiitd</IIITD:instituteName>
     <IIITD:hasDept>
       <IIITD:InternationalStudent rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#internationDept">
         <IIITD:scholarType>Residential</IIITD:scholarType>
@@ -2151,38 +2154,35 @@ Shortlisting: Applicants will be filtered based on the SUPR score, and then rank
       </IIITD:InternationalStudent>
     </IIITD:hasDept>
     <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eceDept"/>
-    <IIITD:phone rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal"
-    >01171985300</IIITD:phone>
-    <IIITD:emailInfo>info@iiitd.ac.in</IIITD:emailInfo>
     <IIITD:hasDept rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#cseDept"/>
     <IIITD:offeredBy rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#admissionsIIITD"/>
   </IIITD:Admissions>
   <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#admissionProcedure">
+    <IIITD:examDetails_pgd>Students who have completed Graduation/Post graduation in Computer Science, Mathematics, Statistics and intend to pursue a career in Data Sciences and AI</IIITD:examDetails_pgd>
     <IIITD:examDetails_international>BTech
 Qualifying exam should be equivalent to the Class-XII exam of CBSE (with Mathematics and Physics as mandatory and Chemistry as highly desirable)</IIITD:examDetails_international>
     <IIITD:isEligibile rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#eligibilty"/>
-    <IIITD:examDetails_mtech>Both GATE and Non-GATE applicants with B. Tech./BE or MCA/MSc in CS/IT(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:examDetails_mtech>
     <IIITD:hasFeeStructure rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#feeStructure"/>
+    <IIITD:examDetails_phd>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude are strongly encouraged to apply</IIITD:examDetails_phd>
+    <IIITD:examDetails_mtech>Both GATE and Non-GATE applicants with B. Tech./BE or MCA/MSc in CS/IT(&amp; its allied areas) with 65% marks are eligible to apply for admission. For GATE Applicants: A GATE score above the qualifying marks announced by GATE in the respective year will be considered valid.</IIITD:examDetails_mtech>
     <IIITD:offeredBy rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#admissionsIIITD"/>
     <IIITD:hasImpDates>
       <IIITD:ImportantDates rdf:about="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#importantDates">
-        <IIITD:resultDate_phd>May 25th,2024</IIITD:resultDate_phd>
-        <IIITD:resultDate_mtech>June 14th,2024</IIITD:resultDate_mtech>
         <IIITD:acceptDatePhD>April 8th,2024</IIITD:acceptDatePhD>
-        <IIITD:resultDate_international>tbd</IIITD:resultDate_international>
-        <IIITD:acceptDatePGD>tbd</IIITD:acceptDatePGD>
-        <IIITD:resultDate_pgd>tbd</IIITD:resultDate_pgd>
-        <IIITD:resultDate_btech>April 23rd,2024</IIITD:resultDate_btech>
-        <IIITD:acceptDateBtech>May 27th, 2024</IIITD:acceptDateBtech>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <IIITD:acceptDateBtech>April 2nd, 2024</IIITD:acceptDateBtech>
+        <IIITD:acceptDateBtech>May 27th, 2024</IIITD:acceptDateBtech>
         <IIITD:acceptDateVisiting>tbd</IIITD:acceptDateVisiting>
+        <IIITD:acceptDatePGD>tbd</IIITD:acceptDatePGD>
+        <IIITD:resultDate_btech>April 23rd,2024</IIITD:resultDate_btech>
+        <IIITD:resultDate_pgd>tbd</IIITD:resultDate_pgd>
+        <IIITD:resultDate_mtech>June 14th,2024</IIITD:resultDate_mtech>
+        <IIITD:resultDate_international>tbd</IIITD:resultDate_international>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <IIITD:resultDate_phd>May 25th,2024</IIITD:resultDate_phd>
       </IIITD:ImportantDates>
     </IIITD:hasImpDates>
-    <IIITD:examDetails_pgd>Students who have completed Graduation/Post graduation in Computer Science, Mathematics, Statistics and intend to pursue a career in Data Sciences and AI</IIITD:examDetails_pgd>
-    <IIITD:examDetails_btech>Joint Admission Counselling, JAC-Delhi, and through IIITD admission process using UCEED rank (Only for some seats in CSD) and Class XII Marks (Only for some seats in CSSS).</IIITD:examDetails_btech>
     <IIITD:requiresSelectionProcedure rdf:resource="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#admissionProcedure"/>
-    <IIITD:examDetails_phd>Candidates qualified for UGC/CSIR JRF, DST INSPIRE, DBT Fellowship and fresh B. Tech. graduates with research aptitude are strongly encouraged to apply</IIITD:examDetails_phd>
+    <IIITD:examDetails_btech>Joint Admission Counselling, JAC-Delhi, and through IIITD admission process using UCEED rank (Only for some seats in CSD) and Class XII Marks (Only for some seats in CSSS).</IIITD:examDetails_btech>
   </owl:NamedIndividual>
   <j.0:Institute rdf:about="http://www.semanticweb.org/ifrah/ontologies/2024/3/admissions#instituteIIITB">
     <j.0:instituteName>International Institute of Information Technology, Bangalore</j.0:instituteName>

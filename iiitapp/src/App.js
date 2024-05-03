@@ -21,6 +21,7 @@ function App() {
         <Router>
             <Navbar />
             <Routes>
+                <Route path="/" element={<Institute />} />
                 <Route path="/institute" element={<Institute />} />
                 <Route path="/departments" element={<Departments />} />
                 <Route
