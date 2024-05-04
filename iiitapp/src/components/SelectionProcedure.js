@@ -108,7 +108,7 @@ function SelectionProcedure() {
             <tr>
             <th scope="col">No.</th>
               <th scope="col">Program Name</th>
-              <th scope="col">Exam Name</th>
+              <th scope="col">Exam Details</th>
               <th scope="col">Application Url</th>
               <th scope="col">Application Start Date</th>
               <th scope="col">Application End Date</th>

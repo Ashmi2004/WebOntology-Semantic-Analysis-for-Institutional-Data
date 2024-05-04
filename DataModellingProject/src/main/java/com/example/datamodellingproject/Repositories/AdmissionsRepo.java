@@ -86,7 +86,8 @@ public class AdmissionsRepo {
     }
 
     public Map<String, List<Map<String, Object>>>  fetchProgrammeSelectionProcedure(Model model){
-        String queryStr= prefix+ "SELECT ?program ?programmeName ?examDate ?examName ?applicationURL ?StartDate ?Deadline ?applicationFees " +
+        String namespace2="http://www.semanticweb.org/ankrutee/ontologies/2024/3/IIITD#";
+        String queryStr= prefix+ "SELECT ?program ?programmeName ?examDate ?examName ?applicationURL ?StartDate ?Deadline ?applicationFees ?examDetails " +
                 "WHERE{ " +
                 "?program a <"+namespace+"Programmes>;<"+
                 namespace+"programmeName> ?programmeName;" +
@@ -103,7 +104,16 @@ public class AdmissionsRepo {
                 namespace1+"formOpenDate> ?StartDate;<"+
                 namespace1+"formClosingDate> ?Deadline;<"+
                 namespace1+"admissionFees> ?applicationFees "+
-                "}} " +
+                "}" +
+
+                "OPTIONAL { ?program <" +namespace2+"examDetails> ?examDetails;<"+
+                namespace2+"applicationURL> ?applicationURL;<" +
+                namespace2+"AcceptanceDate> ?StartDate;<"+
+                namespace2+"applicationFees> ?applicationFees;<" +
+                namespace2+"applicationDeadline> ?Deadline" +
+                " }"+
+
+                "} " +
                 "ORDER BY ?program";
         Query query= QueryFactory.create(queryStr);
         Map<String, List<Map<String, Object>>>  jsonArray =sparql.executeQuery(model,query);

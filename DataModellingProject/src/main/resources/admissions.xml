@@ -1,4 +1,4 @@
-<admissions xmlns="file:///src/main/resources" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<admissions xmlns="file://src/main/resources" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Data>
     <Classes>
       <class>
